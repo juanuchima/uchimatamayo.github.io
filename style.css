@@ -67,12 +67,10 @@ img {
     flex-direction: column;
 
     background:
-
         linear-gradient(
             rgba(0, 0, 0, 0.30),
             rgba(0, 0, 0, 0.55)
         ),
-
         url('images/Paranal.jpg');
 
     background-color: #081525;
