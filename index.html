@@ -3,435 +3,18 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Juan Pablo Uchima Tamayo - Astronomer, Data Scientist and Educator">
 
     <title>Juan Pablo Uchima Tamayo | Astronomer</title>
 
+    <link rel="stylesheet" href="style.css">
+
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;600;700;800&display=swap"
-          rel="stylesheet">
-
-    <style>
-
-        :root {
-            --background: #ffffff;
-            --alternate: #f1f5f9;
-            --card: #ffffff;
-            --text: #172033;
-            --muted: #64748b;
-            --primary: #087eae;
-            --border: #dce4ed;
-        }
-
-        body.dark {
-            --background: #0b1220;
-            --alternate: #101b2d;
-            --card: #172337;
-            --text: #e2e8f0;
-            --muted: #a4b4c8;
-            --primary: #67c8f2;
-            --border: #2b3b51;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 130px;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background: var(--background);
-            color: var(--text);
-            line-height: 1.8;
-            transition: background 0.3s, color 0.3s;
-        }
-
-        h1, h2, h3 {
-            font-family: 'Montserrat', sans-serif;
-        }
-
-        a {
-            text-decoration: none;
-            color: var(--primary);
-        }
-
-        p {
-            margin-bottom: 15px;
-        }
-
-        /* NAVIGATION */
-
-        header {
-            background: #081525;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-
-        nav {
-            max-width: 1400px;
-            margin: auto;
-            padding: 20px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 20px;
-        }
-
-        .logo {
-            color: white;
-            font-size: 22px;
-            font-weight: 800;
-            letter-spacing: 2px;
-            white-space: nowrap;
-        }
-
-        .nav-links {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 20px;
-        }
-
-        .nav-links a {
-            color: #e2e8f0;
-            font-size: 13px;
-            font-weight: 500;
-        }
-
-        .nav-links a:hover {
-            color: #67c8f2;
-        }
-
-        #theme-toggle {
-            background: transparent;
-            border: none;
-            color: white;
-            font-size: 20px;
-            cursor: pointer;
-        }
-
-        /* HOME */
-
-        .hero {
-            min-height: 85vh;
-            position: relative;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 80px 20px;
-            color: white;
-            background:
-                linear-gradient(
-                    rgba(5, 15, 30, 0.55),
-                    rgba(5, 15, 30, 0.85)
-                ),
-                url('images/background.jpg');
-
-            background-color: #081525;
-            background-position: center;
-            background-size: cover;
-        }
-
-        #stars {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-        }
-
-        .hero-content {
-            position: relative;
-            z-index: 1;
-            max-width: 1000px;
-        }
-
-        .profile-photo {
-            width: 170px;
-            height: 170px;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 4px solid white;
-            margin-bottom: 25px;
-        }
-
-        .profile-placeholder {
-            width: 170px;
-            height: 170px;
-            border-radius: 50%;
-            border: 3px solid #8bd5f5;
-            background: #172c45;
-            margin: 0 auto 25px;
-            display: grid;
-            place-items: center;
-            font-size: 45px;
-            font-weight: 700;
-        }
-
-        .hero h1 {
-            font-size: clamp(32px, 5vw, 55px);
-            line-height: 1.2;
-            margin-bottom: 15px;
-            font-weight: 800;
-        }
-
-        .hero h2 {
-            font-size: clamp(16px, 3vw, 23px);
-            font-weight: 500;
-            color: #8bd5f5;
-            margin-bottom: 25px;
-        }
-
-        .hero p {
-            color: #d4deec;
-            font-size: 17px;
-        }
-
-        .location {
-            font-size: 14px !important;
-        }
-
-        .hero-buttons {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 15px;
-            margin: 30px 0;
-        }
-
-        .btn {
-            display: inline-block;
-            background: #087eae;
-            color: white;
-            padding: 12px 25px;
-            border-radius: 6px;
-            font-size: 14px;
-            font-weight: 600;
-            transition: 0.2s;
-        }
-
-        .btn:hover {
-            background: #05668f;
-            transform: translateY(-3px);
-        }
-
-        .btn-outline {
-            background: transparent;
-            border: 1px solid #8bd5f5;
-        }
-
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 25px;
-            margin-top: 30px;
-        }
-
-        .social-links a {
-            color: white;
-            font-size: 25px;
-            transition: 0.2s;
-        }
-
-        .social-links a:hover {
-            color: #8bd5f5;
-            transform: translateY(-3px);
-        }
-
-        /* SECTIONS */
-
-        .section {
-            padding: 85px 6%;
-        }
-
-        .container {
-            max-width: 1150px;
-            margin: auto;
-        }
-
-        .alternate {
-            background: var(--alternate);
-        }
-
-        .section-label {
-            display: block;
-            color: var(--primary);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 3px;
-            margin-bottom: 10px;
-        }
-
-        .section h2 {
-            font-size: clamp(28px, 4vw, 38px);
-            margin-bottom: 30px;
-        }
-
-        .section h2::after {
-            content: '';
-            display: block;
-            width: 55px;
-            height: 3px;
-            background: var(--primary);
-            margin-top: 12px;
-        }
-
-        /* CARDS */
-
-        .card-grid {
-            display: grid;
-            grid-template-columns:
-                repeat(auto-fit, minmax(260px, 1fr));
-            gap: 25px;
-            margin-top: 35px;
-        }
-
-        .card {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 30px;
-            transition: 0.25s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-        }
-
-        .card > i {
-            color: var(--primary);
-            font-size: 32px;
-            margin-bottom: 20px;
-        }
-
-        .card h3 {
-            font-size: 18px;
-            margin-bottom: 12px;
-        }
-
-        .card p {
-            font-size: 14px;
-            color: var(--muted);
-        }
-
-        .tag {
-            display: inline-block;
-            border: 1px solid var(--border);
-            border-radius: 20px;
-            padding: 4px 12px;
-            font-size: 11px;
-            font-weight: 600;
-            color: var(--primary);
-        }
-
-        /* PUBLICATIONS */
-
-        .publication {
-            padding: 25px;
-            margin: 25px 0;
-            border-left: 3px solid var(--primary);
-            background: var(--alternate);
-            border-radius: 0 8px 8px 0;
-        }
-
-        .year {
-            color: var(--primary);
-            font-weight: 700;
-        }
-
-        /* CONTACT */
-
-        .contact {
-            text-align: center;
-        }
-
-        .contact h2::after {
-            margin: 12px auto;
-        }
-
-        .contact .btn {
-            margin: 20px 0;
-        }
-
-        /* FOOTER */
-
-        footer {
-            background: #081525;
-            color: #b0bed0;
-            text-align: center;
-            padding: 30px;
-            font-size: 13px;
-        }
-
-        footer p {
-            margin-bottom: 5px;
-        }
-
-        /* RESPONSIVE DESIGN */
-
-        @media (max-width: 900px) {
-
-            nav {
-                flex-direction: column;
-                gap: 12px;
-            }
-
-            .nav-links {
-                justify-content: center;
-                gap: 12px;
-            }
-
-            .nav-links a {
-                font-size: 12px;
-            }
-
-            .section {
-                padding: 60px 6%;
-            }
-
-        }
-
-        @media (max-width: 480px) {
-
-            .card-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .hero-buttons {
-                flex-direction: column;
-                align-items: center;
-            }
-
-            .profile-photo,
-            .profile-placeholder {
-                width: 130px;
-                height: 130px;
-            }
-
-            html {
-                scroll-padding-top: 190px;
-            }
-
-        }
-
-    </style>
-
 </head>
 
 <body>
@@ -439,15 +22,10 @@
     <!-- NAVIGATION -->
 
     <header>
-
-        <nav>
-
-            <a class="logo" href="#home">
-                JP. UCHIMA
-            </a>
+        <nav class="navbar">
+            <a class="logo" href="#home">JP. UCHIMA</a>
 
             <div class="nav-links">
-
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#research">Research</a>
@@ -458,14 +36,11 @@
                 <a href="#contact">Contact</a>
 
                 <button id="theme-toggle"
-                        aria-label="Change color theme">
+                        aria-label="Toggle dark mode">
                     <i class="fas fa-moon"></i>
                 </button>
-
             </div>
-
         </nav>
-
     </header>
 
 
@@ -473,26 +48,15 @@
 
     <section id="home" class="hero">
 
-        <canvas id="stars" aria-hidden="true"></canvas>
-
         <div class="hero-content">
 
             <img src="images/profile.jpg"
                  alt="Juan Pablo Uchima Tamayo"
-                 class="profile-photo"
-                 onerror="this.style.display='none'; document.getElementById('initials').style.display='grid';">
-
-            <div id="initials"
-                 class="profile-placeholder"
-                 style="display:none;">
-                JP
-            </div>
+                 class="profile-photo">
 
             <h1>Juan Pablo Uchima Tamayo</h1>
 
-            <h2>
-                Astronomer | Data Scientist | Educator
-            </h2>
+            <h2>Astronomer | Data Scientist | Educator</h2>
 
             <p>
                 Exploring the night sky through science,
@@ -510,19 +74,39 @@
                     Explore my research
                 </a>
 
-                <a href="#contact" class="btn btn-outline">
-                    Contact me
+                <a href="files/CV.pdf"
+                   class="btn btn-outline"
+                   target="_blank">
+                    <i class="fas fa-download"></i>
+                    Curriculum Vitae
                 </a>
 
             </div>
 
             <div class="social-links">
 
-                <a href="https://github.com/juanuchima"
+                <a href="https://github.com/uchimatamayo"
                    target="_blank"
-                   rel="noopener noreferrer"
                    aria-label="GitHub">
                     <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://scholar.google.com/"
+                   target="_blank"
+                   aria-label="Google Scholar">
+                    <i class="fas fa-graduation-cap"></i>
+                </a>
+
+                <a href="https://orcid.org/"
+                   target="_blank"
+                   aria-label="ORCID">
+                    <i class="fab fa-orcid"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank"
+                   aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
                 </a>
 
                 <a href="mailto:juan.uchima@noirlab.edu"
@@ -541,76 +125,54 @@
 
     <section id="about" class="section">
 
-        <div class="container">
+        <span class="section-label">01 / ABOUT</span>
 
-            <span class="section-label">
-                01 / ABOUT
-            </span>
+        <h2>About me</h2>
 
-            <h2>About me</h2>
+        <p>
+            I am an astronomer and data scientist based in
+            La Serena, Chile. My research focuses on night
+            sky brightness, artificial light at night (ALAN),
+            light pollution and the protection of astronomical
+            observing sites.
+        </p>
 
-            <p>
-                I am an astronomer and data scientist based
-                in La Serena, Chile. My research focuses on
-                night sky brightness (NSB), artificial light
-                at night (ALAN), light pollution and the
-                protection of astronomical observing sites.
-            </p>
+        <p>
+            My work combines ground-based observations,
+            satellite remote sensing, computational modelling
+            and data science to understand the spatial and
+            temporal evolution of artificial light at night.
+        </p>
 
-            <p>
-                My work combines ground-based observations,
-                satellite remote sensing, computational
-                modelling and data science to understand
-                the spatial and temporal evolution of
-                artificial light at night.
-            </p>
+        <p>
+            I am also interested in astronomy education,
+            accessibility and the development of inclusive
+            educational resources for people with visual
+            disabilities.
+        </p>
 
-            <p>
-                I am also interested in astronomy education,
-                science communication and the development of
-                accessible educational resources for people
-                with visual disabilities.
-            </p>
+        <div class="card-grid">
 
-            <div class="card-grid">
+            <article class="card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>Education</h3>
+                <p>PhD in Astronomy</p>
+                <p>Universidad de La Serena, Chile</p>
+            </article>
 
-                <article class="card">
+            <article class="card">
+                <i class="fas fa-briefcase"></i>
+                <h3>Current position</h3>
+                <p>Data Scientist</p>
+                <p>AURA / OPCC</p>
+            </article>
 
-                    <i class="fas fa-graduation-cap"></i>
-
-                    <h3>Education</h3>
-
-                    <p>Doctoral studies in Astronomy</p>
-
-                    <p>Universidad de La Serena, Chile</p>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-briefcase"></i>
-
-                    <h3>Professional position</h3>
-
-                    <p>Data Scientist</p>
-
-                    <p>AURA / OPCC</p>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-globe-americas"></i>
-
-                    <h3>Research location</h3>
-
-                    <p>La Serena, Chile</p>
-
-                    <p>Dark-sky protection in northern Chile</p>
-
-                </article>
-
-            </div>
+            <article class="card">
+                <i class="fas fa-globe-americas"></i>
+                <h3>Research location</h3>
+                <p>La Serena, Chile</p>
+                <p>Dark-sky protection in northern Chile</p>
+            </article>
 
         </div>
 
@@ -621,102 +183,69 @@
 
     <section id="research" class="section alternate">
 
-        <div class="container">
+        <span class="section-label">02 / RESEARCH</span>
 
-            <span class="section-label">
-                02 / RESEARCH
-            </span>
+        <h2>Research interests</h2>
 
-            <h2>Research interests</h2>
+        <div class="card-grid">
 
-            <div class="card-grid">
+            <article class="card">
+                <i class="fas fa-star"></i>
+                <h3>Night Sky Brightness</h3>
+                <p>
+                    Monitoring and characterization of
+                    natural and artificial night sky brightness
+                    using ground-based instruments.
+                </p>
+            </article>
 
-                <article class="card">
+            <article class="card">
+                <i class="fas fa-lightbulb"></i>
+                <h3>Artificial Light at Night</h3>
+                <p>
+                    Spatial and temporal analysis of light
+                    pollution and its effects on astronomical
+                    observations and nocturnal environments.
+                </p>
+            </article>
 
-                    <i class="fas fa-star"></i>
+            <article class="card">
+                <i class="fas fa-satellite"></i>
+                <h3>Satellite Remote Sensing</h3>
+                <p>
+                    Analysis of nighttime satellite observations,
+                    including VIIRS, DMSP-OLS and SDGSAT-1.
+                </p>
+            </article>
 
-                    <h3>Night Sky Brightness</h3>
+            <article class="card">
+                <i class="fas fa-code"></i>
+                <h3>Computational Modelling</h3>
+                <p>
+                    Modelling artificial sky brightness,
+                    radiative transfer and light pollution
+                    scenarios.
+                </p>
+            </article>
 
-                    <p>
-                        Monitoring and characterization of
-                        natural and artificial night sky
-                        brightness using ground-based
-                        astronomical instruments.
-                    </p>
+            <article class="card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Data Science</h3>
+                <p>
+                    Scientific programming, geospatial analysis,
+                    data visualization and statistical modelling.
+                </p>
+            </article>
 
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-lightbulb"></i>
-
-                    <h3>Artificial Light at Night</h3>
-
-                    <p>
-                        Analysis of artificial light emissions
-                        and their effects on astronomical
-                        observations and nocturnal ecosystems.
-                    </p>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-satellite"></i>
-
-                    <h3>Satellite Remote Sensing</h3>
-
-                    <p>
-                        Analysis of nighttime satellite
-                        observations using VIIRS, DMSP-OLS
-                        and SDGSAT-1 data.
-                    </p>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-code"></i>
-
-                    <h3>Computational Modelling</h3>
-
-                    <p>
-                        Numerical simulations of light
-                        propagation and artificial sky
-                        brightness.
-                    </p>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-chart-line"></i>
-
-                    <h3>Data Science</h3>
-
-                    <p>
-                        Scientific programming, geospatial
-                        analysis, data visualization and
-                        statistical modelling.
-                    </p>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-universal-access"></i>
-
-                    <h3>Inclusive Astronomy</h3>
-
-                    <p>
-                        Development of accessible astronomy
-                        experiences through tactile models
-                        and inclusive education.
-                    </p>
-
-                </article>
-
-            </div>
+            <article class="card">
+                <i class="fas fa-universal-access"></i>
+                <h3>Inclusive Astronomy</h3>
+                <p>
+                    Accessible astronomy education through
+                    tactile models and inclusive learning
+                    experiences.
+                </p>
+            </article>
 
         </div>
 
@@ -727,48 +256,42 @@
 
     <section id="publications" class="section">
 
-        <div class="container">
+        <span class="section-label">03 / PUBLICATIONS</span>
 
-            <span class="section-label">
-                03 / PUBLICATIONS
-            </span>
+        <h2>Scientific publications</h2>
 
-            <h2>Scientific publications</h2>
+        <p>
+            Peer-reviewed publications and scientific
+            contributions related to light pollution,
+            night sky brightness and astronomy.
+        </p>
 
-            <p>
-                Scientific contributions related to night
-                sky brightness, artificial light at night
-                and dark-sky protection.
-            </p>
+        <!-- Add your verified publications here -->
 
-            <!--
-            Add your publications here.
+        <div class="publication">
 
-            Example:
+            <span class="year">2024</span>
 
-            <article class="publication">
+            <h3>Publication title</h3>
 
-                <span class="year">2024</span>
+            <p>Authors</p>
 
-                <h3>Title of the scientific article</h3>
+            <p><em>The Astronomical Journal</em></p>
 
-                <p>Authors</p>
+            <!-- Replace # with your DOI -->
 
-                <p><em>Journal name</em></p>
-
-                <a href="DOI-LINK" target="_blank">
-                    Read publication
-                </a>
-
-            </article>
-
-            -->
-
-            <p>
-                Full publication list coming soon.
-            </p>
+            <a href="#" class="text-link">
+                <i class="fas fa-external-link-alt"></i>
+                Read article
+            </a>
 
         </div>
+
+        <a href="https://scholar.google.com/"
+           target="_blank"
+           class="btn">
+            Google Scholar
+        </a>
 
     </section>
 
@@ -777,91 +300,55 @@
 
     <section id="projects" class="section alternate">
 
-        <div class="container">
+        <span class="section-label">04 / PROJECTS</span>
 
-            <span class="section-label">
-                04 / PROJECTS
-            </span>
+        <h2>Research projects</h2>
 
-            <h2>Research projects</h2>
+        <div class="card-grid">
 
-            <div class="card-grid">
+            <article class="card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>ILLUMINA Online</h3>
+                <p>
+                    A web-based platform designed to make
+                    light pollution modelling more accessible
+                    and support dark-sky protection.
+                </p>
+                <span class="tag">Light pollution modelling</span>
+            </article>
 
-                <article class="card">
+            <article class="card">
+                <i class="fas fa-camera"></i>
+                <h3>Night Sky Monitoring</h3>
+                <p>
+                    Monitoring and characterization of night
+                    sky brightness at astronomical sites
+                    in northern Chile.
+                </p>
+                <span class="tag">Dark-sky protection</span>
+            </article>
 
-                    <i class="fas fa-laptop-code"></i>
+            <article class="card">
+                <i class="fas fa-earth-americas"></i>
+                <h3>Satellite Nighttime Lights</h3>
+                <p>
+                    Analysis of historical and contemporary
+                    satellite observations to investigate
+                    artificial light emissions.
+                </p>
+                <span class="tag">Remote sensing</span>
+            </article>
 
-                    <h3>ILLUMINA Online</h3>
-
-                    <p>
-                        A web-based platform designed to
-                        make light pollution modelling more
-                        accessible and support dark-sky
-                        protection.
-                    </p>
-
-                    <span class="tag">
-                        Light pollution modelling
-                    </span>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-camera"></i>
-
-                    <h3>Night Sky Monitoring</h3>
-
-                    <p>
-                        Monitoring and characterization of
-                        night sky brightness at astronomical
-                        sites in northern Chile.
-                    </p>
-
-                    <span class="tag">
-                        Dark-sky protection
-                    </span>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-earth-americas"></i>
-
-                    <h3>Satellite Nighttime Lights</h3>
-
-                    <p>
-                        Historical and spatial analysis of
-                        artificial light emissions using
-                        satellite remote sensing.
-                    </p>
-
-                    <span class="tag">
-                        Remote sensing
-                    </span>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-hand"></i>
-
-                    <h3>AstronomíaConTacto</h3>
-
-                    <p>
-                        Development of tactile astronomical
-                        models and accessible educational
-                        experiences for people with visual
-                        disabilities.
-                    </p>
-
-                    <span class="tag">
-                        Inclusive education
-                    </span>
-
-                </article>
-
-            </div>
+            <article class="card">
+                <i class="fas fa-hand"></i>
+                <h3>AstronomíaConTacto</h3>
+                <p>
+                    Development of tactile astronomical
+                    models and accessible educational
+                    experiences.
+                </p>
+                <span class="tag">Inclusive education</span>
+            </article>
 
         </div>
 
@@ -872,55 +359,34 @@
 
     <section id="teaching" class="section">
 
-        <div class="container">
+        <span class="section-label">05 / TEACHING</span>
 
-            <span class="section-label">
-                05 / TEACHING
-            </span>
+        <h2>Teaching experience</h2>
 
-            <h2>Teaching experience</h2>
+        <p>
+            My teaching experience includes university-level
+            courses in physics, mathematics and engineering.
+        </p>
 
-            <p>
-                University-level teaching in physics,
-                mathematics and engineering.
-            </p>
+        <div class="card-grid">
 
-            <div class="card-grid">
+            <article class="card">
+                <h3>Physics</h3>
+                <p>Physics I</p>
+                <p>Physics II</p>
+                <p>Electromagnetism</p>
+            </article>
 
-                <article class="card">
+            <article class="card">
+                <h3>Mathematics</h3>
+                <p>Calculus II</p>
+                <p>Algebra II</p>
+            </article>
 
-                    <i class="fas fa-atom"></i>
-
-                    <h3>Physics</h3>
-
-                    <p>Physics I</p>
-                    <p>Physics II</p>
-                    <p>Electromagnetism</p>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-square-root-variable"></i>
-
-                    <h3>Mathematics</h3>
-
-                    <p>Calculus II</p>
-                    <p>Algebra II</p>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-bolt"></i>
-
-                    <h3>Engineering</h3>
-
-                    <p>Electrical Engineering and Motors</p>
-
-                </article>
-
-            </div>
+            <article class="card">
+                <h3>Engineering</h3>
+                <p>Electrical Engineering and Motors</p>
+            </article>
 
         </div>
 
@@ -931,64 +397,42 @@
 
     <section id="outreach" class="section alternate">
 
-        <div class="container">
+        <span class="section-label">06 / OUTREACH</span>
 
-            <span class="section-label">
-                06 / OUTREACH
-            </span>
+        <h2>Education and outreach</h2>
 
-            <h2>Education and outreach</h2>
+        <p>
+            I believe astronomy should be accessible to everyone.
+            My outreach activities focus on inclusive astronomy,
+            science communication and environmental awareness.
+        </p>
 
-            <p>
-                I believe astronomy should be accessible
-                to everyone. My outreach activities focus
-                on inclusive education, environmental
-                awareness and science communication.
-            </p>
+        <div class="card-grid">
 
-            <div class="card-grid">
+            <article class="card">
+                <h3>Inclusive Astronomy</h3>
+                <p>
+                    Tactile models and accessible educational
+                    activities for people with visual disabilities.
+                </p>
+            </article>
 
-                <article class="card">
+            <article class="card">
+                <h3>Dark-Sky Education</h3>
+                <p>
+                    Educational activities focused on light
+                    pollution and the importance of protecting
+                    natural darkness.
+                </p>
+            </article>
 
-                    <i class="fas fa-universal-access"></i>
-
-                    <h3>Inclusive Astronomy</h3>
-
-                    <p>
-                        Accessible astronomical experiences
-                        through tactile educational models.
-                    </p>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-moon"></i>
-
-                    <h3>Dark-Sky Education</h3>
-
-                    <p>
-                        Educational activities about light
-                        pollution and the importance of
-                        protecting natural darkness.
-                    </p>
-
-                </article>
-
-                <article class="card">
-
-                    <i class="fas fa-users"></i>
-
-                    <h3>Science Communication</h3>
-
-                    <p>
-                        Bringing astronomy closer to schools,
-                        communities and the general public.
-                    </p>
-
-                </article>
-
-            </div>
+            <article class="card">
+                <h3>Science Communication</h3>
+                <p>
+                    Bringing astronomy closer to schools,
+                    communities and the general public.
+                </p>
+            </article>
 
         </div>
 
@@ -999,33 +443,22 @@
 
     <section id="contact" class="section contact">
 
-        <div class="container">
+        <span class="section-label">07 / CONTACT</span>
 
-            <span class="section-label">
-                07 / CONTACT
-            </span>
+        <h2>Let's connect</h2>
 
-            <h2>Let's connect</h2>
+        <p>
+            I am interested in scientific collaborations,
+            research projects and educational initiatives.
+        </p>
 
-            <p>
-                I am interested in scientific collaborations,
-                research projects and educational initiatives.
-            </p>
+        <a href="mailto:juan.uchima@noirlab.edu"
+           class="btn">
+            <i class="fas fa-envelope"></i>
+            Contact me
+        </a>
 
-            <a href="mailto:juan.uchima@noirlab.edu"
-               class="btn">
-
-                <i class="fas fa-envelope"></i>
-
-                Contact me
-
-            </a>
-
-            <p>
-                La Serena, Coquimbo Region, Chile
-            </p>
-
-        </div>
+        <p>La Serena, Coquimbo Region, Chile</p>
 
     </section>
 
@@ -1039,9 +472,7 @@
             Juan Pablo Uchima Tamayo
         </p>
 
-        <p>
-            Powered by GitHub Pages
-        </p>
+        <p>Designed for GitHub Pages</p>
 
     </footer>
 
@@ -1050,30 +481,19 @@
 
     <script>
 
-        // Automatic year
-
         document.getElementById("year").textContent =
             new Date().getFullYear();
 
-
-        // Dark mode
-
-        const toggle =
-            document.getElementById("theme-toggle");
+        const toggle = document.getElementById("theme-toggle");
 
         if (localStorage.getItem("theme") === "dark") {
-
             document.body.classList.add("dark");
-
         }
 
         function updateIcon() {
-
-            toggle.innerHTML =
-                document.body.classList.contains("dark")
+            toggle.innerHTML = document.body.classList.contains("dark")
                 ? '<i class="fas fa-sun"></i>'
                 : '<i class="fas fa-moon"></i>';
-
         }
 
         updateIcon();
@@ -1093,50 +513,7 @@
 
         });
 
-
-        // Starry background
-
-        const canvas = document.getElementById("stars");
-
-        const ctx = canvas.getContext("2d");
-
-        function drawStars() {
-
-            canvas.width = canvas.offsetWidth;
-            canvas.height = canvas.offsetHeight;
-
-            ctx.clearRect(
-                0, 0, canvas.width, canvas.height
-            );
-
-            for (let i = 0; i < 250; i++) {
-
-                const x = Math.random() * canvas.width;
-                const y = Math.random() * canvas.height;
-                const radius = Math.random() * 1.5;
-                const opacity = Math.random() * 0.8 + 0.2;
-
-                ctx.beginPath();
-
-                ctx.arc(
-                    x, y, radius, 0, Math.PI * 2
-                );
-
-                ctx.fillStyle =
-                    `rgba(255,255,255,${opacity})`;
-
-                ctx.fill();
-
-            }
-
-        }
-
-        drawStars();
-
-        window.addEventListener("resize", drawStars);
-
     </script>
 
 </body>
-
 </html>
