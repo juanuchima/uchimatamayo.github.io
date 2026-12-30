@@ -1588,6 +1588,15 @@ body.inner-page {
     }
 
 }
+.publications-summary a {
+    color: #087eae;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.publications-summary a:hover {
+    color: #18394e;
+}
 
 
 /* =========================================
