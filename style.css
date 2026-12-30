@@ -1,15 +1,11 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
 
-
-/* =========================================
-   1. GENERAL SETTINGS
-========================================= */
+/* GENERAL */
 
 :root {
     --primary: #18394e;
     --secondary: #64748b;
-    --background: #ffffff;
     --text: #243447;
     --border: #dce3e9;
 }
@@ -21,15 +17,15 @@
 }
 
 html {
-    scroll-behavior: smooth;
     min-height: 100%;
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: 'Inter', sans-serif;
     color: var(--text);
-    background: var(--background);
     line-height: 1.8;
+    background: #ffffff;
 }
 
 h1, h2, h3 {
@@ -45,9 +41,7 @@ img {
 }
 
 
-/* =========================================
-   2. HOME BACKGROUND - PARANAL
-========================================= */
+/* PARANAL BACKGROUND */
 
 body.home-page {
 
@@ -62,38 +56,36 @@ body.home-page {
     background-image:
         linear-gradient(
             rgba(0, 0, 0, 0.20),
-            rgba(0, 0, 0, 0.45)
+            rgba(0, 0, 0, 0.40)
         ),
-        url("https://juanuchima.github.io/uchimatamayo.github.io/images/Paranal.jpg");
+        url("./images/Paranal.jpg");
 
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
 
-    color: #ffffff;
+    color: white;
 }
 
 
-/* =========================================
-   3. NAVIGATION MENU
-========================================= */
+/* NAVIGATION */
 
 .home-header {
-    width: 100%;
     background: transparent;
+    width: 100%;
 }
 
 .navbar {
-    width: 100%;
     max-width: 1600px;
+    width: 100%;
 
-    margin: 0 auto;
+    margin: auto;
     padding: 30px 5%;
 
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
 
     gap: 30px;
 }
@@ -103,60 +95,58 @@ body.home-page {
     font-size: 21px;
     font-weight: 700;
     letter-spacing: 3px;
-
+    color: white;
     white-space: nowrap;
-    color: #ffffff;
 }
 
 .nav-links {
     display: flex;
-    align-items: center;
     flex-wrap: wrap;
+    align-items: center;
     gap: 24px;
 }
 
 .nav-links a {
-    color: #ffffff;
+    color: white;
 
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 500;
-
-    text-transform: uppercase;
     letter-spacing: 1px;
+    text-transform: uppercase;
 
     padding-bottom: 5px;
 
     border-bottom: 1px solid transparent;
 
-    transition: 0.3s ease;
+    transition: 0.3s;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-    border-bottom: 1px solid #ffffff;
+    border-bottom: 1px solid white;
 }
 
 
-/* =========================================
-   4. HOME PAGE CONTENT
-========================================= */
+/* MAIN CONTENT */
 
 .hero {
+
     flex: 1;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
+    padding: 60px 25px;
+
     text-align: center;
 
-    padding: 60px 25px;
+    background: transparent;
 }
 
 .hero-content {
-    width: 100%;
     max-width: 1200px;
-
+    width: 100%;
     animation: appear 1.2s ease;
 }
 
@@ -174,66 +164,59 @@ body.home-page {
 
 }
 
-.welcome {
-    font-size: 12px;
-    font-weight: 400;
-
-    letter-spacing: 6px;
-
-    margin-bottom: 25px;
-
-    color: #ffffff;
-}
-
 .hero h1 {
+
     font-size: clamp(35px, 5vw, 70px);
     font-weight: 600;
     line-height: 1.2;
 
-    letter-spacing: 3px;
     text-transform: uppercase;
+    letter-spacing: 3px;
 
-    color: #ffffff;
+    color: white;
 
-    text-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+    text-shadow: 0 2px 15px rgba(0,0,0,0.7);
 }
 
 .hero-line {
+
     width: 100px;
     height: 1px;
 
-    background: #ffffff;
+    background: white;
 
     margin: 30px auto;
 }
 
 .hero h2 {
-    font-size: clamp(16px, 2vw, 23px);
-    font-weight: 400;
 
+    font-size: clamp(16px, 2vw, 23px);
+
+    font-weight: 400;
     letter-spacing: 2px;
 
     margin-bottom: 20px;
 
-    color: #ffffff;
+    color: white;
 }
 
 .hero-description {
+
     font-size: 16px;
     font-weight: 300;
 
-    color: #f1f5f9;
+    color: #ffffff;
 
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    text-shadow: 0 2px 8px rgba(0,0,0,0.6);
 }
 
 
-/* =========================================
-   5. HOME BUTTONS
-========================================= */
+/* BUTTONS */
 
 .hero-buttons {
+
     display: flex;
+
     justify-content: center;
     flex-wrap: wrap;
 
@@ -243,49 +226,47 @@ body.home-page {
 }
 
 .hero-btn {
+
     display: inline-block;
-
-    color: #ffffff;
-
-    border: 1px solid #ffffff;
 
     padding: 14px 32px;
 
+    color: white;
+
+    border: 1px solid white;
+
     font-size: 12px;
     font-weight: 500;
-
     letter-spacing: 2px;
 
-    background: rgba(0, 0, 0, 0.15);
+    background: rgba(0,0,0,0.15);
 
-    transition: 0.3s ease;
+    transition: 0.3s;
 }
 
 .hero-btn:hover {
-    background: #ffffff;
+
+    background: white;
     color: #102030;
 
     transform: translateY(-3px);
 }
 
 
-/* =========================================
-   6. HOME FOOTER
-========================================= */
+/* FOOTER */
 
 .home-footer {
-    width: 100%;
 
     text-align: center;
 
     padding: 25px 20px;
 
-    color: #ffffff;
-
+    color: white;
     background: transparent;
 }
 
 .social-links {
+
     display: flex;
     justify-content: center;
 
@@ -295,36 +276,42 @@ body.home-page {
 }
 
 .social-links a {
-    font-size: 23px;
-    color: #ffffff;
 
-    transition: 0.3s ease;
+    color: white;
+
+    font-size: 23px;
+
+    transition: 0.3s;
 }
 
 .social-links a:hover {
-    transform: translateY(-4px);
+
     color: #8bd5f5;
+
+    transform: translateY(-3px);
 }
 
 .home-footer p {
+
     font-size: 13px;
+
     letter-spacing: 1px;
 }
 
 .copyright {
+
     margin-top: 12px;
 
-    font-size: 10px !important;
+    font-size: 11px !important;
 
     opacity: 0.8;
 }
 
 
-/* =========================================
-   7. INTERNAL PAGES
-========================================= */
+/* INTERNAL PAGES */
 
 body.inner-page {
+
     min-height: 100vh;
 
     display: flex;
@@ -336,12 +323,12 @@ body.inner-page {
 }
 
 .inner-header {
-    width: 100%;
 
     background: #102334;
 }
 
 .page-content {
+
     flex: 1;
 
     width: 90%;
@@ -351,6 +338,7 @@ body.inner-page {
 }
 
 .page-title {
+
     font-size: clamp(30px, 4vw, 45px);
     font-weight: 600;
 
@@ -360,6 +348,7 @@ body.inner-page {
 }
 
 .page-title::after {
+
     content: '';
 
     display: block;
@@ -377,6 +366,7 @@ body.inner-page {
 }
 
 .page-content h2 {
+
     color: var(--primary);
 
     font-size: 25px;
@@ -385,6 +375,7 @@ body.inner-page {
 }
 
 .page-content h3 {
+
     color: var(--primary);
 
     font-size: 18px;
@@ -393,11 +384,10 @@ body.inner-page {
 }
 
 
-/* =========================================
-   8. ABOUT ME
-========================================= */
+/* ABOUT ME */
 
 .about-layout {
+
     display: grid;
 
     grid-template-columns: 300px 1fr;
@@ -408,8 +398,8 @@ body.inner-page {
 }
 
 .profile-photo {
-    width: 100%;
 
+    width: 100%;
     aspect-ratio: 3 / 4;
 
     object-fit: cover;
@@ -418,6 +408,7 @@ body.inner-page {
 }
 
 .photo-placeholder {
+
     background: #e9eef2;
 
     aspect-ratio: 3 / 4;
@@ -435,12 +426,14 @@ body.inner-page {
 }
 
 .subtitle {
+
     color: var(--secondary);
 
     font-size: 17px;
 }
 
 .content-section {
+
     margin-top: 45px;
 
     border-top: 1px solid var(--border);
@@ -449,11 +442,10 @@ body.inner-page {
 }
 
 
-/* =========================================
-   9. RESEARCH AND PROJECTS
-========================================= */
+/* RESEARCH */
 
 .research-item {
+
     display: grid;
 
     grid-template-columns: 280px 1fr;
@@ -466,13 +458,12 @@ body.inner-page {
 }
 
 .research-item img {
+
     width: 100%;
 
     aspect-ratio: 4 / 3;
 
     object-fit: cover;
-
-    border-radius: 4px;
 }
 
 .research-item h2 {
@@ -484,6 +475,7 @@ body.inner-page {
 }
 
 .research-icon {
+
     display: grid;
     place-items: center;
 
@@ -497,29 +489,31 @@ body.inner-page {
 }
 
 
-/* =========================================
-   10. PUBLICATIONS
-========================================= */
+/* PUBLICATIONS */
 
 .publication {
+
     padding: 25px 0;
 
     border-bottom: 1px solid var(--border);
 }
 
 .publication h3 {
+
     color: var(--primary);
 
     margin-bottom: 10px;
 }
 
 .publication-year {
+
     font-weight: 700;
 
     color: var(--secondary);
 }
 
 .text-link {
+
     color: #087eae;
 
     font-weight: 600;
@@ -530,37 +524,28 @@ body.inner-page {
 }
 
 
-/* =========================================
-   11. INTERNAL BUTTONS
-========================================= */
+/* INTERNAL BUTTONS */
 
 .page-btn {
+
     display: inline-block;
 
     padding: 12px 25px;
 
-    color: #ffffff;
+    color: white;
 
     background: var(--primary);
 
     font-size: 13px;
 
     letter-spacing: 1px;
-
-    transition: 0.3s ease;
 }
 
 .page-btn:hover {
     background: #087eae;
 }
 
-
-/* =========================================
-   12. INTERNAL FOOTER
-========================================= */
-
 .inner-footer {
-    width: 100%;
 
     background: #102334;
 
@@ -574,54 +559,48 @@ body.inner-page {
 }
 
 
-/* =========================================
-   13. TABLETS
-========================================= */
+/* TABLETS */
 
 @media (max-width: 1000px) {
 
     .navbar {
+
         flex-direction: column;
 
         gap: 20px;
     }
 
     .nav-links {
+
         justify-content: center;
 
         gap: 15px;
     }
 
     .nav-links a {
-        font-size: 11px;
+        font-size: 12px;
     }
 
     .about-layout {
+
         grid-template-columns: 220px 1fr;
 
         gap: 25px;
     }
-
 }
 
 
-/* =========================================
-   14. MOBILE DEVICES
-========================================= */
+/* MOBILE */
 
 @media (max-width: 650px) {
 
     body.home-page {
+
         background-attachment: scroll;
-        background-position: center center;
     }
 
     .navbar {
         padding: 20px;
-    }
-
-    .nav-links {
-        gap: 12px;
     }
 
     .hero {
@@ -629,17 +608,13 @@ body.inner-page {
     }
 
     .hero h1 {
-        font-size: 35px;
 
+        font-size: 35px;
         letter-spacing: 1px;
     }
 
     .hero h2 {
         font-size: 16px;
-    }
-
-    .welcome {
-        letter-spacing: 3px;
     }
 
     .hero-buttons {
@@ -652,26 +627,27 @@ body.inner-page {
 
     .about-layout,
     .research-item {
+
         grid-template-columns: 1fr;
     }
 
     .profile-photo,
     .photo-placeholder {
+
         max-width: 260px;
     }
 
     .page-content {
+
         margin: 35px auto;
     }
-
 }
 
 
-/* =========================================
-   15. ACCESSIBILITY
-========================================= */
+/* ACCESSIBILITY */
 
 a:focus-visible {
+
     outline: 2px solid #38bdf8;
     outline-offset: 5px;
 }
@@ -679,9 +655,9 @@ a:focus-visible {
 @media (prefers-reduced-motion: reduce) {
 
     * {
+
         animation: none !important;
         transition: none !important;
         scroll-behavior: auto !important;
     }
-
 }
