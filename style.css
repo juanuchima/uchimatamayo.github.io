@@ -13,6 +13,10 @@
     --border: #dce3e9;
     --link: #087eae;
     --nav-background: #102334;
+
+    --page-width: 1200px;
+    --academic-column: 190px;
+    --academic-gap: 30px;
 }
 
 * {
@@ -110,11 +114,13 @@ body.home-page {
 
 .logo {
     font-family: 'Montserrat', sans-serif;
+
     font-size: 20px;
     font-weight: 600;
     letter-spacing: 2px;
 
     white-space: nowrap;
+
     color: #ffffff;
 }
 
@@ -360,7 +366,7 @@ body.home-page {
 
 
 /* =========================================
-   8. INTERNAL PAGES
+   8. INTERNAL PAGES - UNIFORM LAYOUT
 ========================================= */
 
 body.inner-page {
@@ -377,18 +383,22 @@ body.inner-page {
     flex: 1;
 
     width: 90%;
-    max-width: 1200px;
+    max-width: var(--page-width);
 
     margin: 50px auto;
 }
 
 .page-title {
+    font-family: 'Montserrat', sans-serif;
+
     font-size: clamp(30px, 4vw, 42px);
     font-weight: 600;
 
     color: var(--primary);
 
-    margin-bottom: 35px;
+    line-height: 1.4;
+
+    margin: 0 0 35px;
 }
 
 .page-title::after {
@@ -547,13 +557,8 @@ body.inner-page {
 
 
 /* =========================================
-   12. ACADEMIC SECTION TITLES
+   12. ACADEMIC SECTIONS
 ========================================= */
-
-.about-page {
-    --academic-column: 190px;
-    --academic-gap: 30px;
-}
 
 .content-section {
     margin-top: 35px;
@@ -826,36 +831,48 @@ body.inner-page {
    18. PUBLICATIONS - MAIN LAYOUT
 ========================================= */
 
+.publications-page {
+    --publication-column: 150px;
+    --publication-gap: 25px;
+}
+
 .publications-page .page-content {
     width: 90%;
-    max-width: 1200px;
+    max-width: var(--page-width);
 
     margin: 50px auto;
 }
 
+/* Full-width layout without sidebar */
+
 .publications-layout {
-    display: grid;
+    display: block;
 
-    grid-template-columns: 210px minmax(0, 1fr);
-
-    align-items: start;
-
-    gap: 45px;
+    width: 100%;
 }
 
-.publications-sidebar .page-title {
-    font-size: 30px;
+.publications-sidebar {
+    width: 100%;
+}
+
+.publications-content {
+    width: 100%;
+
+    min-width: 0;
+}
+
+.publications-page .page-title,
+.publications-page .publications-sidebar .page-title {
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: clamp(30px, 4vw, 42px);
     font-weight: 600;
 
     line-height: 1.4;
 
-    margin-top: 0;
+    color: var(--primary);
 
-    overflow-wrap: break-word;
-}
-
-.publications-content {
-    min-width: 0;
+    margin: 0 0 35px;
 }
 
 
@@ -871,7 +888,7 @@ body.inner-page {
 
     color: var(--secondary);
 
-    margin: 0 0 25px;
+    margin: 0 0 30px;
 }
 
 .publications-summary a {
@@ -890,6 +907,8 @@ body.inner-page {
 ========================================= */
 
 .publication-group {
+    width: 100%;
+
     margin-bottom: 35px;
 }
 
@@ -900,83 +919,93 @@ body.inner-page {
 .publications-page .publication-group > h2 {
     font-family: 'Montserrat', sans-serif;
 
-    font-size: 22px;
+    font-size: 24px;
     font-weight: 600;
 
     color: var(--primary);
 
-    margin: 0 0 12px;
+    margin: 0 0 15px;
 }
 
 
 /* =========================================
-   21. INDIVIDUAL PUBLICATIONS
+   21. PUBLICATIONS AND CONFERENCES ROWS
 ========================================= */
 
-.publication-entry {
+.publications-page .publication-entry,
+.publications-page .conference-entry {
     display: grid;
 
-    grid-template-columns: 65px minmax(0, 1fr);
-
-    gap: 20px;
+    grid-template-columns:
+        var(--publication-column) minmax(0, 1fr);
 
     align-items: start;
+
+    gap: var(--publication-gap);
 
     padding: 20px 0;
 
     border-bottom: 1px solid var(--border);
 }
 
-.publication-entry:last-child {
+.publications-page .publication-entry:last-child,
+.publications-page .conference-entry:last-child {
     border-bottom: none;
 }
 
-.publication-date {
+.publication-info,
+.conference-info {
+    min-width: 0;
+}
+
+
+/* =========================================
+   22. PUBLICATION AND CONFERENCE DATES
+========================================= */
+
+.publication-date,
+.conference-date {
     font-family: 'Inter', sans-serif;
 
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 500;
 
     line-height: 1.7;
 
     color: var(--secondary);
 }
 
-.publication-info {
-    min-width: 0;
-}
-
 
 /* =========================================
-   22. PUBLICATION TITLES
+   23. PUBLICATION TITLES
 ========================================= */
 
 .publications-page .publication-title {
     font-family: 'Montserrat', sans-serif;
 
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 600;
 
-    line-height: 1.6;
+    line-height: 1.7;
 
     margin: 0 0 6px;
 }
 
 .publication-title a {
-    color: var(--primary);
+    color: var(--link);
 
     transition: color 0.2s ease;
 }
 
 .publication-title a:hover {
-    color: var(--link);
+    color: var(--primary);
 
     text-decoration: underline;
 }
 
 
 /* =========================================
-   23. PUBLICATION AUTHORS AND JOURNALS
+   24. PUBLICATION AUTHORS AND JOURNALS
 ========================================= */
 
 .publications-page .publication-authors {
@@ -1014,7 +1043,7 @@ body.inner-page {
 
 
 /* =========================================
-   24. ADDITIONAL PUBLICATION SETTINGS
+   25. ADDITIONAL PUBLICATION SETTINGS
 ========================================= */
 
 .publication {
@@ -1060,64 +1089,47 @@ body.inner-page {
 
 
 /* =========================================
-   25. CONFERENCES & SCIENTIFIC MEETINGS
+   26. CONFERENCES & SCIENTIFIC MEETINGS
 ========================================= */
 
+.conferences-section,
 .conferences-layout {
-    margin-top: 50px;
+    width: 100%;
+
+    margin-top: 45px;
 
     padding-top: 35px;
 
     border-top: 1px solid var(--border);
 }
 
-.conferences-layout .page-title {
-    font-size: 28px;
+.publications-page .conferences-section > .page-title,
+.publications-page .conferences-layout .page-title {
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: clamp(28px, 3.5vw, 36px);
+    font-weight: 600;
+
+    color: var(--primary);
 
     line-height: 1.4;
+
+    margin: 0 0 35px;
 }
 
 
 /* =========================================
-   26. CONFERENCE ENTRIES
+   27. CONFERENCE GROUPS
 ========================================= */
 
-.conference-entry {
-    display: grid;
-
-    grid-template-columns: 100px minmax(0, 1fr);
-
-    gap: 20px;
-
-    align-items: start;
-
-    padding: 20px 0;
-
-    border-bottom: 1px solid var(--border);
+.conferences-section .publication-group,
+.conferences-layout .publication-group {
+    margin-bottom: 35px;
 }
 
-.conference-entry:last-child {
-    border-bottom: none;
-}
-
-.conference-info {
-    min-width: 0;
-}
-
-
-/* =========================================
-   27. CONFERENCE DATES
-========================================= */
-
-.conference-date {
-    font-family: 'Inter', sans-serif;
-
-    font-size: 13px;
-    font-weight: 500;
-
-    line-height: 1.7;
-
-    color: var(--secondary);
+.conferences-section .publication-group:last-child,
+.conferences-layout .publication-group:last-child {
+    margin-bottom: 0;
 }
 
 
@@ -1133,7 +1145,7 @@ body.inner-page {
 
     flex-wrap: wrap;
 
-    gap: 5px 15px;
+    gap: 5px 20px;
 
     margin-bottom: 8px;
 }
@@ -1157,7 +1169,7 @@ body.inner-page {
 .conference-location {
     font-family: 'Inter', sans-serif;
 
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 500;
 
     color: var(--secondary);
@@ -1167,16 +1179,16 @@ body.inner-page {
 
 
 /* =========================================
-   29. CONFERENCE PRESENTATION TITLE
+   29. CONFERENCE PRESENTATION TITLES
 ========================================= */
 
 .publications-page .conference-title {
     font-family: 'Inter', sans-serif;
 
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 400;
 
-    line-height: 1.8;
+    line-height: 1.7;
 
     color: var(--text);
 
@@ -1184,6 +1196,8 @@ body.inner-page {
 }
 
 .publications-page .conference-role {
+    font-family: 'Inter', sans-serif;
+
     font-size: 14px;
     font-weight: 500;
     font-style: italic;
@@ -1299,30 +1313,9 @@ body.inner-page {
         gap: 25px;
     }
 
-    .publications-layout {
-        grid-template-columns: 170px minmax(0, 1fr);
-
-        gap: 30px;
-    }
-
-    .publications-sidebar .page-title {
-        font-size: 25px;
-    }
-
-    .publication-entry {
-        grid-template-columns: 55px minmax(0, 1fr);
-
-        gap: 15px;
-    }
-
-    .conference-entry {
-        grid-template-columns: 90px minmax(0, 1fr);
-
-        gap: 15px;
-    }
-
-    .conferences-layout .page-title {
-        font-size: 23px;
+    .publications-page {
+        --publication-column: 120px;
+        --publication-gap: 20px;
     }
 
     .conference-header {
@@ -1346,6 +1339,9 @@ body.inner-page {
         background-position: center center;
     }
 
+
+    /* HEADER */
+
     .navbar {
         padding: 20px;
     }
@@ -1363,6 +1359,9 @@ body.inner-page {
     .nav-links a {
         font-size: 10px;
     }
+
+
+    /* HOME */
 
     .hero {
         padding: 25px 15px;
@@ -1400,6 +1399,9 @@ body.inner-page {
 
         letter-spacing: 0.5px;
     }
+
+
+    /* INTERNAL PAGES */
 
     .page-content {
         width: 90%;
@@ -1444,6 +1446,9 @@ body.inner-page {
 
         text-align: left;
     }
+
+
+    /* ACADEMIC SECTIONS */
 
     .content-section {
         margin-top: 25px;
@@ -1504,28 +1509,34 @@ body.inner-page {
         margin: 30px auto;
     }
 
-    .publications-layout {
-        grid-template-columns: 1fr;
-
-        gap: 15px;
-    }
-
-    .publications-sidebar .page-title {
+    .publications-page .page-title,
+    .publications-page .publications-sidebar .page-title {
         font-size: 28px;
 
-        margin-bottom: 5px;
+        margin-bottom: 25px;
     }
 
     .publications-page .publication-group > h2 {
-        font-size: 20px;
+        font-size: 21px;
     }
 
-    .publication-entry {
-        grid-template-columns: 45px minmax(0, 1fr);
+    .publications-page .publication-entry,
+    .publications-page .conference-entry {
+        grid-template-columns: 1fr;
 
-        gap: 12px;
+        gap: 6px;
 
         padding: 18px 0;
+    }
+
+    .publication-date,
+    .conference-date {
+        font-size: 12px;
+    }
+
+    .publication-date br,
+    .conference-date br {
+        display: none;
     }
 
     .publications-page .publication-title {
@@ -1537,33 +1548,29 @@ body.inner-page {
         font-size: 13px;
     }
 
-    .publication-date {
-        font-size: 12px;
-    }
-
 
     /* CONFERENCES */
 
+    .conferences-section,
     .conferences-layout {
         margin-top: 30px;
 
         padding-top: 25px;
     }
 
-    .conferences-layout .page-title {
+    .publications-page .conferences-section > .page-title,
+    .publications-page .conferences-layout .page-title {
         font-size: 26px;
+
+        margin-bottom: 25px;
     }
 
-    .conference-entry {
-        grid-template-columns: 75px minmax(0, 1fr);
+    .conference-header {
+        flex-direction: column;
 
-        gap: 12px;
+        align-items: flex-start;
 
-        padding: 15px 0;
-    }
-
-    .conference-date {
-        font-size: 11px;
+        gap: 5px;
     }
 
     .publications-page .conference-header h3 {
@@ -1577,7 +1584,7 @@ body.inner-page {
     }
 
     .publications-page .conference-title {
-        font-size: 13px;
+        font-size: 14px;
     }
 
 }
