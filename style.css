@@ -1,5 +1,4 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
 
 
 /* =========================================
@@ -9,8 +8,8 @@
 :root {
     --primary: #18394e;
     --secondary: #64748b;
-    --text: #334155;
     --background: #ffffff;
+    --text: #334155;
     --border: #dce3e9;
     --link: #087eae;
     --nav-background: #102334;
@@ -29,9 +28,10 @@ html {
 
 body {
     font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
     color: var(--text);
     background: var(--background);
-    line-height: 1.8;
 }
 
 h1, h2, h3, h4 {
@@ -48,7 +48,7 @@ img {
 
 
 /* =========================================
-   2. HOME PAGE BACKGROUND
+   2. HOME BACKGROUND - PARANAL
 ========================================= */
 
 body.home-page {
@@ -78,11 +78,10 @@ body.home-page {
 
 
 /* =========================================
-   3. NAVIGATION
+   3. HEADER AND NAVIGATION
 ========================================= */
 
 .home-header {
-    display: block;
     width: 100%;
     background: transparent;
 }
@@ -93,82 +92,67 @@ body.home-page {
 }
 
 .navbar {
+    width: 100%;
+    max-width: 1600px;
+
+    margin: 0 auto;
+    padding: 25px 5%;
 
     display: flex;
     justify-content: space-between;
     align-items: center;
 
-    width: 100%;
-    max-width: 1600px;
-
-    margin: 0 auto;
-    padding: 30px 5%;
-
     gap: 25px;
 }
 
-.home-page .navbar {
+.home-header .navbar {
     justify-content: flex-end;
 }
 
 .logo {
-
     font-family: 'Montserrat', sans-serif;
 
-    font-size: 21px;
+    font-size: 20px;
     font-weight: 600;
     letter-spacing: 2px;
 
     white-space: nowrap;
-
     color: #ffffff;
 }
 
 .nav-links {
-
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-
     gap: 25px;
 }
 
 .nav-links a {
-
     color: #ffffff;
 
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 500;
-    letter-spacing: 1.5px;
 
+    letter-spacing: 1px;
     text-transform: uppercase;
 
-    padding-bottom: 5px;
-
     border-bottom: 1px solid transparent;
+    padding-bottom: 5px;
 
     transition: 0.3s ease;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-
-    border-bottom: 1px solid #ffffff;
-}
-
-.home-page .nav-links a {
-
-    font-size: 14px;
-    letter-spacing: 2px;
+    border-bottom-color: #ffffff;
 }
 
 
 /* =========================================
-   4. HOME MAIN CONTENT
+   4. HOME PAGE CONTENT
 ========================================= */
 
 .hero {
-
     flex: 1;
 
     display: flex;
@@ -178,17 +162,27 @@ body.home-page {
     text-align: center;
 
     padding: 35px 25px;
-
-    background: transparent;
 }
 
 .hero-content {
-
     width: 100%;
     max-width: 1100px;
 
-    opacity: 1;
-    animation: none;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
 }
 
 
@@ -197,7 +191,6 @@ body.home-page {
 ========================================= */
 
 .home-profile-photo {
-
     display: block;
 
     width: 220px;
@@ -211,31 +204,33 @@ body.home-page {
 
     margin: 0 auto 28px;
 
-    box-shadow: 0 5px 30px rgba(0,0,0,0.40);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
 }
 
-
-/* =========================================
-   6. HOME PERSONAL NAME
-========================================= */
-
-.hero h1.home-name {
+.hero h1,
+.hero h1.home-name,
+.home-name {
+    font-family: 'Montserrat', sans-serif;
 
     font-size: clamp(25px, 3vw, 42px);
     font-weight: 500;
 
+    line-height: 1.4;
     letter-spacing: 2px;
-    line-height: 1.3;
 
     text-transform: none;
-
     color: #ffffff;
 
-    text-shadow: 0 2px 15px rgba(0,0,0,0.6);
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+}
+
+.hero h2 {
+    font-size: clamp(16px, 2vw, 23px);
+    font-weight: 400;
+    color: #ffffff;
 }
 
 .hero-line {
-
     width: 80px;
     height: 1px;
 
@@ -244,159 +239,144 @@ body.home-page {
     margin: 25px auto;
 }
 
+.welcome {
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 15px;
+    color: #f1f5f9;
+}
+
 
 /* =========================================
-   7. HOME BUTTONS
-   TWO ROWS - THREE COLUMNS
+   6. HOME BUTTONS
 ========================================= */
 
 .hero-buttons {
-
     display: grid;
 
-    grid-template-columns:
-        repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
 
     gap: 20px;
 
-    max-width: 800px;
     width: 100%;
+    max-width: 800px;
 
     margin: 35px auto 0;
 }
 
 .hero-btn {
-
     display: flex;
 
-    justify-content: center;
     align-items: center;
+    justify-content: center;
 
     min-height: 58px;
-    width: 100%;
 
     padding: 15px 22px;
 
-    border: 1px solid rgba(255,255,255,0.90);
-
-    background: rgba(0,0,0,0.20);
-
-    -webkit-backdrop-filter: blur(3px);
-    backdrop-filter: blur(3px);
-
     color: #ffffff;
 
-    font-size: 13px;
-    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
     letter-spacing: 2px;
+    text-transform: uppercase;
 
-    text-align: center;
+    background: rgba(0, 0, 0, 0.20);
+
+    border: 1px solid rgba(255, 255, 255, 0.85);
+
+    backdrop-filter: blur(3px);
 
     transition: 0.3s ease;
 }
 
 .hero-btn:hover {
-
     background: #ffffff;
-    color: #102030;
+    color: var(--nav-background);
 
     transform: translateY(-3px);
-
-    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
 }
 
 
 /* =========================================
-   8. HOME FOOTER
+   7. HOME FOOTER
 ========================================= */
 
 .home-footer {
-
     width: 100%;
-
-    background: transparent;
 
     text-align: center;
 
     padding: 25px 20px;
 
+    background: transparent;
     color: #ffffff;
 }
 
 .social-links {
-
     display: flex;
-
     justify-content: center;
-    align-items: center;
 
     gap: 25px;
-
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .social-links a {
-
-    font-size: 23px;
-
     color: #ffffff;
+
+    font-size: 22px;
 
     transition: 0.3s ease;
 }
 
 .social-links a:hover {
-
     color: #8bd5f5;
 
     transform: translateY(-3px);
 }
 
-.location {
-
+.home-footer p,
+.home-footer .location {
     font-size: 13px;
-
     letter-spacing: 1px;
 }
 
 .copyright {
-
+    font-size: 11px !important;
     margin-top: 10px;
-
-    font-size: 11px;
-    letter-spacing: 1px;
-
-    opacity: 0.75;
+    opacity: 0.8;
 }
 
 
 /* =========================================
-   9. INTERNAL PAGES
+   8. INTERNAL PAGES
 ========================================= */
 
 body.inner-page {
-
     min-height: 100vh;
 
     display: flex;
     flex-direction: column;
 
     background: #ffffff;
-
     color: var(--text);
 }
 
 .page-content {
-
     flex: 1;
 
     width: 90%;
-    max-width: 1250px;
+    max-width: 1200px;
 
-    margin: 55px auto;
+    margin: 50px auto;
 }
 
 .page-title {
-
     font-size: clamp(30px, 4vw, 42px);
     font-weight: 600;
 
@@ -406,7 +386,6 @@ body.inner-page {
 }
 
 .page-title::after {
-
     content: '';
 
     display: block;
@@ -414,208 +393,185 @@ body.inner-page {
     width: 70px;
     height: 2px;
 
-    background: var(--primary);
+    margin-top: 12px;
 
-    margin-top: 15px;
+    background: var(--primary);
+}
+
+.page-content h2 {
+    font-size: 26px;
+    font-weight: 600;
+
+    color: var(--primary);
+
+    margin: 30px 0 20px;
+}
+
+.page-content h3 {
+    font-size: 17px;
+    font-weight: 600;
+
+    color: var(--primary);
+
+    margin-bottom: 8px;
 }
 
 .page-content p {
     margin-bottom: 20px;
 }
 
-.page-content h2 {
-
-    color: var(--primary);
-
-    font-size: 26px;
-
-    margin: 30px 0 20px;
-}
-
-.page-content h3 {
-
-    color: var(--primary);
-
-    font-size: 17px;
-
-    margin-bottom: 8px;
-}
-
 
 /* =========================================
-   10. ABOUT ME - GENERAL LAYOUT
+   9. ABOUT ME - MAIN LAYOUT
 ========================================= */
 
 .about-layout {
-
     display: grid;
 
-    grid-template-columns:
-        260px minmax(0, 1fr);
-
-    gap: 50px;
+    grid-template-columns: 260px minmax(0, 1fr);
 
     align-items: start;
+
+    gap: 45px;
 }
 
 .about-profile {
+    width: 100%;
 
     text-align: center;
 }
 
-.profile-photo {
 
+/* =========================================
+   10. ABOUT ME - PERSONAL PHOTO
+========================================= */
+
+.about-profile .profile-photo {
     display: block;
 
     width: 100%;
+    max-width: 260px;
 
-    aspect-ratio: 3 / 4;
+    height: auto;
 
     object-fit: cover;
     object-position: center;
 
-    border-radius: 5px;
+    border-radius: 4px;
 
-    margin-bottom: 20px;
+    margin: 0 auto 12px;
 }
 
+
+/* SMALL NAME BELOW THE PHOTO */
+
+.about-page .about-profile h2,
+.about-page .about-profile h3,
+.about-page .about-profile .profile-name {
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+
+    color: var(--primary);
+
+    text-align: center;
+    letter-spacing: 0;
+
+    margin: 0;
+}
+
+
+/* REMOVE PROFILE SOCIAL LINKS AND LOCATION */
+
+.about-profile .profile-social,
+.about-profile .profile-location {
+    display: none;
+}
+
+
+/* OPTIONAL PHOTO PLACEHOLDER */
+
 .photo-placeholder {
-
-    background: #e9eef2;
-
+    width: 100%;
     aspect-ratio: 3 / 4;
 
     display: grid;
     place-items: center;
 
+    background: #edf2f6;
+    color: var(--secondary);
+
     font-size: 50px;
-
-    color: var(--secondary);
 }
 
 
 /* =========================================
-   11. ABOUT ME - PERSONAL INFORMATION
-========================================= */
-
-.about-profile h2 {
-
-    font-size: 19px;
-    font-weight: 600;
-
-    line-height: 1.5;
-
-    color: var(--primary);
-
-    margin: 15px 0 10px;
-}
-
-.profile-location {
-
-    font-size: 14px;
-
-    color: var(--secondary);
-}
-
-.profile-social {
-
-    display: flex;
-
-    justify-content: center;
-
-    gap: 20px;
-
-    margin-top: 15px;
-}
-
-.profile-social a {
-
-    color: var(--primary);
-
-    font-size: 23px;
-
-    transition: 0.3s ease;
-}
-
-.profile-social a:hover {
-
-    color: var(--link);
-
-    transform: translateY(-3px);
-}
-
-
-/* =========================================
-   12. ABOUT ME - BIOGRAPHY
+   11. ABOUT ME - BIOGRAPHY
 ========================================= */
 
 .about-text {
+    font-family: 'Inter', sans-serif;
 
-    width: 100%;
-
-    min-width: 0;
-
-    font-size: 16px;
+    font-size: 15px;
+    font-weight: 400;
 
     line-height: 1.9;
 
     color: var(--text);
+
+    text-align: justify;
+}
+
+.about-text p {
+    margin: 0 0 20px;
+
+    hyphens: auto;
+}
+
+.about-text p:last-child {
+    margin-bottom: 0;
 }
 
 .about-text h2 {
     margin-top: 0;
 }
 
-.about-text p {
+.about-text a {
+    color: var(--link);
+    font-weight: 500;
+}
 
-    margin-top: 0;
-
-    margin-bottom: 22px;
-
-    text-align: justify;
-
-    hyphens: auto;
+.about-text a:hover {
+    text-decoration: underline;
 }
 
 .subtitle {
-
     color: var(--secondary);
 
     font-size: 17px;
 }
 
-.about-text a,
-.content-section a {
-
-    color: var(--link);
-
-    font-weight: 500;
-
-    text-decoration: none;
-}
-
-.about-text a:hover,
-.content-section a:hover {
-
-    text-decoration: underline;
-}
-
 
 /* =========================================
-   13. UNIFIED ACADEMIC SECTIONS
+   12. ACADEMIC SECTION TITLES
 ========================================= */
 
-.content-section {
+.about-page {
+    --academic-column: 190px;
+    --academic-gap: 30px;
+}
 
+.content-section {
     margin-top: 35px;
 
-    padding-top: 20px;
+    padding-top: 25px;
 
     border-top: 1px solid var(--border);
 }
 
-.content-section h2 {
-
+.content-section > h2 {
     font-family: 'Montserrat', sans-serif;
 
     font-size: 26px;
@@ -626,29 +582,38 @@ body.inner-page {
     margin: 0 0 20px;
 }
 
+.content-section a {
+    color: var(--link);
+}
 
-/* COMMON TWO-COLUMN LAYOUT */
+.content-section a:hover {
+    text-decoration: underline;
+}
 
-.interest-item,
-.education-item {
 
+/* =========================================
+   13. UNIFORM ACADEMIC ROWS
+========================================= */
+
+.about-page .interest-item,
+.about-page .education-item {
     display: grid;
 
     grid-template-columns:
-        170px minmax(0, 1fr);
-
-    gap: 30px;
+        var(--academic-column) minmax(0, 1fr);
 
     align-items: start;
 
-    padding: 20px 0;
+    gap: var(--academic-gap);
 
-    border-bottom: 1px solid var(--border);
+    padding: 20px 0;
+    margin: 0;
+
+    border-bottom: 1px solid #e2e8f0;
 }
 
-.interest-item:last-child,
-.education-item:last-child {
-
+.about-page .interest-item:last-child,
+.about-page .education-item:last-child {
     border-bottom: none;
 }
 
@@ -657,7 +622,8 @@ body.inner-page {
    14. RESEARCH INTERESTS
 ========================================= */
 
-.interest-item h3 {
+.about-page .interest-item h3 {
+    font-family: 'Montserrat', sans-serif;
 
     font-size: 16px;
     font-weight: 600;
@@ -669,7 +635,8 @@ body.inner-page {
     margin: 0;
 }
 
-.interest-item p {
+.about-page .interest-item p {
+    font-family: 'Inter', sans-serif;
 
     font-size: 15px;
     font-weight: 400;
@@ -679,8 +646,6 @@ body.inner-page {
     color: var(--text);
 
     margin: 0;
-
-    text-align: left;
 }
 
 
@@ -688,52 +653,46 @@ body.inner-page {
    15. EDUCATION
 ========================================= */
 
-
-/* EDUCATION DATES */
-
 .education-date {
+    font-family: 'Inter', sans-serif;
 
     font-size: 14px;
     font-weight: 500;
 
+    line-height: 1.7;
+
     color: var(--secondary);
-
-    line-height: 1.6;
-
-    padding: 0;
 }
 
-
-/* UNIVERSITY AND LOCATION */
+.education-details {
+    min-width: 0;
+}
 
 .education-header {
-
     display: flex;
 
     justify-content: space-between;
-
     align-items: baseline;
-
     flex-wrap: wrap;
 
-    gap: 5px 20px;
+    gap: 8px 20px;
 
-    margin-bottom: 5px;
+    margin-bottom: 6px;
 }
 
 .education-header h3 {
+    font-family: 'Montserrat', sans-serif;
 
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 600;
 
     color: var(--primary);
-
-    line-height: 1.6;
 
     margin: 0;
 }
 
 .education-location {
+    font-family: 'Inter', sans-serif;
 
     font-size: 13px;
     font-weight: 500;
@@ -743,24 +702,8 @@ body.inner-page {
     white-space: nowrap;
 }
 
-
-/* ACADEMIC DEGREE */
-
-.education-details p.education-degree {
-
-    font-size: 15px;
-    font-style: italic;
-    font-weight: 500;
-
-    color: #475569;
-
-    margin: 0 0 8px;
-}
-
-
-/* THESIS AND SUPERVISORS */
-
 .education-details p {
+    font-family: 'Inter', sans-serif;
 
     font-size: 15px;
     font-weight: 400;
@@ -769,14 +712,27 @@ body.inner-page {
 
     color: var(--text);
 
-    margin: 0 0 5px;
-
     text-align: left;
+
+    margin: 0 0 5px;
+}
+
+.education-details .education-degree {
+    font-size: 15px;
+    font-weight: 500;
+    font-style: italic;
+
+    color: #475569;
+
+    margin: 0 0 10px;
 }
 
 .education-details strong {
-
     font-weight: 600;
+}
+
+.education-details p:last-child {
+    margin-bottom: 0;
 }
 
 
@@ -785,49 +741,43 @@ body.inner-page {
 ========================================= */
 
 .experience-item {
-
     padding: 20px 0;
 
     border-bottom: 1px solid var(--border);
 }
 
 .experience-item:last-child {
-
     border-bottom: none;
 }
 
 .experience-item h3 {
-
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 600;
 
     color: var(--primary);
 
-    margin: 0 0 5px;
+    margin-bottom: 5px;
 }
 
 .experience-item p {
-
     font-size: 15px;
 
-    color: var(--secondary);
+    color: var(--text);
 
-    line-height: 1.7;
-
-    margin: 0;
+    margin-bottom: 0;
 }
 
 
 /* =========================================
-   17. RESEARCH AND PROJECTS
+   17. RESEARCH AND PROJECTS PAGES
 ========================================= */
 
 .research-item {
-
     display: grid;
 
-    grid-template-columns:
-        280px minmax(0, 1fr);
+    grid-template-columns: 280px minmax(0, 1fr);
+
+    align-items: start;
 
     gap: 35px;
 
@@ -837,12 +787,10 @@ body.inner-page {
 }
 
 .research-item:last-child {
-
     border-bottom: none;
 }
 
 .research-item img {
-
     width: 100%;
 
     aspect-ratio: 4 / 3;
@@ -853,34 +801,31 @@ body.inner-page {
 }
 
 .research-item h2 {
-
     font-size: 22px;
 
     margin-top: 0;
+    margin-bottom: 12px;
 }
 
 .research-item p {
+    font-size: 15px;
+    line-height: 1.8;
 
     color: var(--text);
-
-    font-size: 15px;
-
-    line-height: 1.8;
 }
 
 .research-icon {
-
     display: grid;
-
     place-items: center;
 
     min-height: 180px;
 
     background: #edf2f6;
-
     color: var(--primary);
 
-    font-size: 55px;
+    font-size: 50px;
+
+    border-radius: 4px;
 }
 
 
@@ -889,81 +834,73 @@ body.inner-page {
 ========================================= */
 
 .publication {
-
-    padding: 20px 0;
+    padding: 25px 0;
 
     border-bottom: 1px solid var(--border);
 }
 
 .publication:last-child {
-
     border-bottom: none;
 }
 
 .publication h3 {
-
     font-size: 17px;
-    font-weight: 600;
 
     color: var(--primary);
 
-    margin-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+.publication p {
+    font-size: 15px;
+
+    margin-bottom: 10px;
 }
 
 .publication-year {
-
     font-size: 14px;
     font-weight: 600;
 
     color: var(--secondary);
 }
 
-.publication p {
-
-    font-size: 15px;
-
-    line-height: 1.7;
-
-    margin-bottom: 5px;
-}
-
 .text-link {
-
     color: var(--link);
 
     font-weight: 500;
 }
 
 .text-link:hover {
-
     text-decoration: underline;
 }
 
 
 /* =========================================
-   19. INTERNAL BUTTONS
+   19. INTERNAL PAGE BUTTONS
 ========================================= */
 
 .page-btn {
-
     display: inline-block;
 
     padding: 12px 25px;
 
+    background: var(--primary);
     color: #ffffff;
 
-    background: var(--primary);
-
     font-size: 13px;
+    font-weight: 500;
 
     letter-spacing: 1px;
+
+    border-radius: 3px;
 
     transition: 0.3s ease;
 }
 
 .page-btn:hover {
-
     background: var(--link);
+
+    color: #ffffff;
 }
 
 
@@ -972,11 +909,9 @@ body.inner-page {
 ========================================= */
 
 .inner-footer {
-
     width: 100%;
 
     background: var(--nav-background);
-
     color: #dce3e9;
 
     text-align: center;
@@ -984,6 +919,8 @@ body.inner-page {
     padding: 25px 20px;
 
     font-size: 12px;
+
+    letter-spacing: 0.3px;
 }
 
 
@@ -993,69 +930,51 @@ body.inner-page {
 
 @media (max-width: 1000px) {
 
-    /* NAVIGATION */
-
     .inner-header .navbar {
-
         flex-direction: column;
 
-        gap: 20px;
+        gap: 18px;
     }
 
-    .inner-header .nav-links {
-
+    .nav-links {
         justify-content: center;
 
-        gap: 15px;
+        gap: 18px;
     }
 
     .nav-links a {
-
-        font-size: 12px;
-    }
-
-
-    /* HOME */
-
-    .hero-buttons {
-
-        max-width: 650px;
-
-        gap: 15px;
+        font-size: 11px;
     }
 
     .home-profile-photo {
-
         width: 190px;
         height: 190px;
     }
 
-
-    /* ABOUT ME */
+    .hero-buttons {
+        max-width: 650px;
+        gap: 15px;
+    }
 
     .about-layout {
-
-        grid-template-columns:
-            210px minmax(0, 1fr);
+        grid-template-columns: 210px minmax(0, 1fr);
 
         gap: 30px;
     }
 
     .about-text {
-
         font-size: 15px;
     }
 
+    .about-page {
+        --academic-column: 155px;
+        --academic-gap: 20px;
+    }
 
-    /* ACADEMIC SECTIONS */
+    .research-item {
+        grid-template-columns: 220px minmax(0, 1fr);
 
-    .interest-item,
-    .education-item {
-
-        grid-template-columns:
-            140px minmax(0, 1fr);
-
-        gap: 20px;
+        gap: 25px;
     }
 
 }
@@ -1067,211 +986,144 @@ body.inner-page {
 
 @media (max-width: 650px) {
 
-    /* HOME BACKGROUND */
-
     body.home-page {
-
         background-attachment: scroll;
-
         background-position: center center;
     }
 
-
-    /* NAVIGATION */
-
     .navbar {
-
         padding: 20px;
     }
 
-    .home-page .navbar {
+    .logo {
+        font-size: 17px;
 
-        justify-content: flex-end;
+        letter-spacing: 1px;
     }
 
+    .nav-links {
+        gap: 12px;
+    }
 
-    /* HOME CONTENT */
+    .nav-links a {
+        font-size: 10px;
+    }
 
     .hero {
-
         padding: 25px 15px;
     }
 
     .home-profile-photo {
-
         width: 150px;
         height: 150px;
 
         margin-bottom: 20px;
     }
 
-    .hero h1.home-name {
+    .hero h1,
+    .hero h1.home-name,
+    .home-name {
+        font-size: 25px;
 
-        font-size: 24px;
-
-        letter-spacing: 0.5px;
+        letter-spacing: 1px;
     }
 
     .hero-buttons {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
 
-        grid-template-columns:
-            repeat(3, minmax(0, 1fr));
-
-        gap: 8px;
+        gap: 10px;
 
         margin-top: 25px;
     }
 
     .hero-btn {
-
         min-height: 48px;
 
-        padding: 10px 4px;
+        padding: 10px 5px;
 
         font-size: 10px;
 
-        letter-spacing: 0;
+        letter-spacing: 0.5px;
     }
-
-    .home-footer {
-
-        padding: 20px 15px;
-    }
-
-
-    /* INTERNAL PAGES */
 
     .page-content {
-
         width: 90%;
 
-        margin: 35px auto;
+        margin: 30px auto;
     }
 
     .page-title {
-
         font-size: 30px;
+
+        margin-bottom: 25px;
     }
 
-
-    /* ABOUT ME */
-
-    .about-layout,
-    .research-item {
-
+    .about-layout {
         grid-template-columns: 1fr;
 
         gap: 25px;
     }
 
-    .about-profile {
-
-        max-width: 240px;
-
-        margin: auto;
+    .about-profile .profile-photo {
+        max-width: 200px;
     }
 
-    .profile-photo,
-    .photo-placeholder {
-
-        max-width: 260px;
-
-        margin-left: auto;
-        margin-right: auto;
+    .about-page .about-profile h3,
+    .about-page .about-profile .profile-name {
+        font-size: 12px;
     }
 
     .about-text {
-
-        font-size: 16px;
-
+        font-size: 15px;
         line-height: 1.8;
-    }
-
-    .about-text p {
 
         text-align: left;
-
-        hyphens: none;
     }
-
-
-    /* ACADEMIC SECTIONS */
 
     .content-section {
+        margin-top: 25px;
 
-        margin-top: 30px;
-
-        padding-top: 15px;
+        padding-top: 20px;
     }
 
-    .content-section h2 {
-
+    .content-section > h2 {
         font-size: 23px;
 
         margin-bottom: 15px;
     }
 
-    .interest-item,
-    .education-item {
-
+    .about-page .interest-item,
+    .about-page .education-item {
         grid-template-columns: 1fr;
 
         gap: 8px;
 
-        padding: 16px 0;
-    }
-
-
-    /* EDUCATION */
-
-    .education-date {
-
-        font-size: 13px;
+        padding: 18px 0;
     }
 
     .education-date br {
-
         display: none;
     }
 
     .education-header {
-
         flex-direction: column;
+        align-items: flex-start;
 
         gap: 3px;
     }
 
-    .education-header h3 {
-
-        font-size: 16px;
-    }
-
     .education-location {
-
-        font-size: 12px;
+        margin-bottom: 5px;
     }
 
-    .education-details p {
+    .research-item {
+        grid-template-columns: 1fr;
 
-        font-size: 14px;
+        gap: 20px;
     }
 
-    .education-details p.education-degree {
-
-        font-size: 15px;
-    }
-
-
-    /* RESEARCH INTERESTS */
-
-    .interest-item h3 {
-
-        font-size: 16px;
-    }
-
-    .interest-item p {
-
-        font-size: 15px;
+    .research-item img {
+        max-width: 100%;
     }
 
 }
@@ -1282,20 +1134,15 @@ body.inner-page {
 ========================================= */
 
 a:focus-visible {
-
     outline: 2px solid #38bdf8;
-
     outline-offset: 5px;
 }
 
 @media (prefers-reduced-motion: reduce) {
 
     * {
-
         animation: none !important;
-
         transition: none !important;
-
         scroll-behavior: auto !important;
     }
 
