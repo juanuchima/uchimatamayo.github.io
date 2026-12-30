@@ -9,7 +9,7 @@
 :root {
     --primary: #18394e;
     --secondary: #64748b;
-    --text: #243447;
+    --text: #334155;
     --background: #ffffff;
     --border: #dce3e9;
     --link: #087eae;
@@ -78,13 +78,18 @@ body.home-page {
 
 
 /* =========================================
-   3. NAVIGATION MENU
+   3. NAVIGATION
 ========================================= */
 
 .home-header {
     display: block;
     width: 100%;
     background: transparent;
+}
+
+.inner-header {
+    width: 100%;
+    background: var(--nav-background);
 }
 
 .navbar {
@@ -217,8 +222,8 @@ body.home-page {
 .hero h1.home-name {
 
     font-size: clamp(25px, 3vw, 42px);
-
     font-weight: 500;
+
     letter-spacing: 2px;
     line-height: 1.3;
 
@@ -249,7 +254,8 @@ body.home-page {
 
     display: grid;
 
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
 
     gap: 20px;
 
@@ -266,8 +272,8 @@ body.home-page {
     justify-content: center;
     align-items: center;
 
-    width: 100%;
     min-height: 58px;
+    width: 100%;
 
     padding: 15px 22px;
 
@@ -379,27 +385,19 @@ body.inner-page {
     color: var(--text);
 }
 
-.inner-header {
-
-    width: 100%;
-
-    background: var(--nav-background);
-}
-
 .page-content {
 
     flex: 1;
 
     width: 90%;
-    max-width: 1100px;
+    max-width: 1250px;
 
-    margin: 65px auto;
+    margin: 55px auto;
 }
 
 .page-title {
 
-    font-size: clamp(30px, 4vw, 45px);
-
+    font-size: clamp(30px, 4vw, 42px);
     font-weight: 600;
 
     color: var(--primary);
@@ -429,16 +427,16 @@ body.inner-page {
 
     color: var(--primary);
 
-    font-size: 25px;
+    font-size: 26px;
 
-    margin: 30px 0 15px;
+    margin: 30px 0 20px;
 }
 
 .page-content h3 {
 
     color: var(--primary);
 
-    font-size: 18px;
+    font-size: 17px;
 
     margin-bottom: 8px;
 }
@@ -452,19 +450,12 @@ body.inner-page {
 
     display: grid;
 
-    grid-template-columns: 260px minmax(0, 1fr);
+    grid-template-columns:
+        260px minmax(0, 1fr);
 
     gap: 50px;
 
     align-items: start;
-}
-
-.about-page .page-content {
-
-    width: 90%;
-    max-width: 1250px;
-
-    margin: 55px auto;
 }
 
 .about-profile {
@@ -510,7 +501,6 @@ body.inner-page {
 .about-profile h2 {
 
     font-size: 19px;
-
     font-weight: 600;
 
     line-height: 1.5;
@@ -569,11 +559,10 @@ body.inner-page {
 
     line-height: 1.9;
 
-    color: #334155;
+    color: var(--text);
 }
 
 .about-text h2 {
-
     margin-top: 0;
 }
 
@@ -595,9 +584,6 @@ body.inner-page {
     font-size: 17px;
 }
 
-
-/* LINKS */
-
 .about-text a,
 .content-section a {
 
@@ -616,12 +602,12 @@ body.inner-page {
 
 
 /* =========================================
-   13. CONTENT SECTIONS
+   13. UNIFIED ACADEMIC SECTIONS
 ========================================= */
 
 .content-section {
 
-    margin-top: 45px;
+    margin-top: 35px;
 
     padding-top: 20px;
 
@@ -630,52 +616,71 @@ body.inner-page {
 
 .content-section h2 {
 
-    font-size: 27px;
+    font-family: 'Montserrat', sans-serif;
 
+    font-size: 26px;
     font-weight: 600;
 
     color: var(--primary);
 
-    margin-top: 15px;
-
-    margin-bottom: 25px;
+    margin: 0 0 20px;
 }
 
 
-/* =========================================
-   14. PROFESSIONAL EXPERIENCE
-========================================= */
+/* COMMON TWO-COLUMN LAYOUT */
 
-.experience-item {
+.interest-item,
+.education-item {
 
-    padding: 18px 0;
+    display: grid;
 
-    border-bottom: 1px solid #e9eef2;
+    grid-template-columns:
+        170px minmax(0, 1fr);
+
+    gap: 30px;
+
+    align-items: start;
+
+    padding: 20px 0;
+
+    border-bottom: 1px solid var(--border);
 }
 
-.experience-item:last-child {
+.interest-item:last-child,
+.education-item:last-child {
 
     border-bottom: none;
 }
 
-.experience-item h3 {
+
+/* =========================================
+   14. RESEARCH INTERESTS
+========================================= */
+
+.interest-item h3 {
+
+    font-size: 16px;
+    font-weight: 600;
+
+    line-height: 1.6;
 
     color: var(--primary);
 
-    font-size: 17px;
-
-    font-weight: 600;
-
-    margin-bottom: 5px;
+    margin: 0;
 }
 
-.experience-item p {
+.interest-item p {
 
     font-size: 15px;
+    font-weight: 400;
 
-    color: var(--secondary);
+    line-height: 1.7;
 
-    margin-bottom: 0;
+    color: var(--text);
+
+    margin: 0;
+
+    text-align: left;
 }
 
 
@@ -683,46 +688,19 @@ body.inner-page {
    15. EDUCATION
 ========================================= */
 
-.education-section {
-
-    margin-top: 45px;
-}
-
-
-/* EDUCATION LAYOUT */
-
-.education-item {
-
-    display: grid;
-
-    grid-template-columns: 140px minmax(0, 1fr);
-
-    gap: 30px;
-
-    padding: 25px 0;
-
-    border-bottom: 1px solid var(--border);
-}
-
-.education-item:last-child {
-
-    border-bottom: none;
-}
-
 
 /* EDUCATION DATES */
 
 .education-date {
 
     font-size: 14px;
-
     font-weight: 500;
 
     color: var(--secondary);
 
     line-height: 1.6;
 
-    padding-top: 3px;
+    padding: 0;
 }
 
 
@@ -740,16 +718,17 @@ body.inner-page {
 
     gap: 5px 20px;
 
-    margin-bottom: 4px;
+    margin-bottom: 5px;
 }
 
 .education-header h3 {
 
-    font-size: 18px;
-
+    font-size: 17px;
     font-weight: 600;
 
     color: var(--primary);
+
+    line-height: 1.6;
 
     margin: 0;
 }
@@ -757,7 +736,6 @@ body.inner-page {
 .education-location {
 
     font-size: 13px;
-
     font-weight: 500;
 
     color: var(--secondary);
@@ -770,15 +748,13 @@ body.inner-page {
 
 .education-details p.education-degree {
 
-    font-size: 16px;
-
+    font-size: 15px;
     font-style: italic;
-
     font-weight: 500;
 
     color: #475569;
 
-    margin: 0 0 10px;
+    margin: 0 0 8px;
 }
 
 
@@ -787,10 +763,11 @@ body.inner-page {
 .education-details p {
 
     font-size: 15px;
+    font-weight: 400;
 
     line-height: 1.7;
 
-    color: #334155;
+    color: var(--text);
 
     margin: 0 0 5px;
 
@@ -804,20 +781,64 @@ body.inner-page {
 
 
 /* =========================================
-   16. RESEARCH AND PROJECTS
+   16. PROFESSIONAL EXPERIENCE
+========================================= */
+
+.experience-item {
+
+    padding: 20px 0;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.experience-item:last-child {
+
+    border-bottom: none;
+}
+
+.experience-item h3 {
+
+    font-size: 17px;
+    font-weight: 600;
+
+    color: var(--primary);
+
+    margin: 0 0 5px;
+}
+
+.experience-item p {
+
+    font-size: 15px;
+
+    color: var(--secondary);
+
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   17. RESEARCH AND PROJECTS
 ========================================= */
 
 .research-item {
 
     display: grid;
 
-    grid-template-columns: 280px minmax(0, 1fr);
+    grid-template-columns:
+        280px minmax(0, 1fr);
 
     gap: 35px;
 
-    padding: 35px 0;
+    padding: 25px 0;
 
     border-bottom: 1px solid var(--border);
+}
+
+.research-item:last-child {
+
+    border-bottom: none;
 }
 
 .research-item img {
@@ -833,12 +854,14 @@ body.inner-page {
 
 .research-item h2 {
 
+    font-size: 22px;
+
     margin-top: 0;
 }
 
 .research-item p {
 
-    color: #475569;
+    color: var(--text);
 
     font-size: 15px;
 
@@ -862,30 +885,35 @@ body.inner-page {
 
 
 /* =========================================
-   17. PUBLICATIONS
+   18. PUBLICATIONS
 ========================================= */
 
 .publication {
 
-    padding: 25px 0;
+    padding: 20px 0;
 
     border-bottom: 1px solid var(--border);
 }
 
+.publication:last-child {
+
+    border-bottom: none;
+}
+
 .publication h3 {
 
-    font-size: 19px;
+    font-size: 17px;
+    font-weight: 600;
 
     color: var(--primary);
 
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
 .publication-year {
 
     font-size: 14px;
-
-    font-weight: 700;
+    font-weight: 600;
 
     color: var(--secondary);
 }
@@ -894,16 +922,16 @@ body.inner-page {
 
     font-size: 15px;
 
-    line-height: 1.8;
+    line-height: 1.7;
 
-    margin-bottom: 8px;
+    margin-bottom: 5px;
 }
 
 .text-link {
 
     color: var(--link);
 
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .text-link:hover {
@@ -913,7 +941,7 @@ body.inner-page {
 
 
 /* =========================================
-   18. INTERNAL BUTTONS
+   19. INTERNAL BUTTONS
 ========================================= */
 
 .page-btn {
@@ -940,7 +968,7 @@ body.inner-page {
 
 
 /* =========================================
-   19. INTERNAL FOOTER
+   20. INTERNAL FOOTER
 ========================================= */
 
 .inner-footer {
@@ -953,17 +981,19 @@ body.inner-page {
 
     text-align: center;
 
-    padding: 30px 20px;
+    padding: 25px 20px;
 
     font-size: 12px;
 }
 
 
 /* =========================================
-   20. TABLETS
+   21. TABLETS
 ========================================= */
 
 @media (max-width: 1000px) {
+
+    /* NAVIGATION */
 
     .inner-header .navbar {
 
@@ -984,17 +1014,8 @@ body.inner-page {
         font-size: 12px;
     }
 
-    .about-layout {
 
-        grid-template-columns: 210px minmax(0, 1fr);
-
-        gap: 30px;
-    }
-
-    .about-text {
-
-        font-size: 15px;
-    }
+    /* HOME */
 
     .hero-buttons {
 
@@ -1006,32 +1027,47 @@ body.inner-page {
     .home-profile-photo {
 
         width: 190px;
-
         height: 190px;
     }
 
-    .education-item {
 
-        grid-template-columns: 115px minmax(0, 1fr);
+    /* ABOUT ME */
 
-        gap: 20px;
+    .about-layout {
+
+        grid-template-columns:
+            210px minmax(0, 1fr);
+
+        gap: 30px;
     }
 
-    .education-header h3 {
+    .about-text {
 
-        font-size: 17px;
+        font-size: 15px;
+    }
+
+
+    /* ACADEMIC SECTIONS */
+
+    .interest-item,
+    .education-item {
+
+        grid-template-columns:
+            140px minmax(0, 1fr);
+
+        gap: 20px;
     }
 
 }
 
 
 /* =========================================
-   21. MOBILE DEVICES
+   22. MOBILE DEVICES
 ========================================= */
 
 @media (max-width: 650px) {
 
-    /* HOME */
+    /* HOME BACKGROUND */
 
     body.home-page {
 
@@ -1039,6 +1075,9 @@ body.inner-page {
 
         background-position: center center;
     }
+
+
+    /* NAVIGATION */
 
     .navbar {
 
@@ -1050,6 +1089,9 @@ body.inner-page {
         justify-content: flex-end;
     }
 
+
+    /* HOME CONTENT */
+
     .hero {
 
         padding: 25px 15px;
@@ -1058,7 +1100,6 @@ body.inner-page {
     .home-profile-photo {
 
         width: 150px;
-
         height: 150px;
 
         margin-bottom: 20px;
@@ -1100,8 +1141,7 @@ body.inner-page {
 
     /* INTERNAL PAGES */
 
-    .page-content,
-    .about-page .page-content {
+    .page-content {
 
         width: 90%;
 
@@ -1112,6 +1152,9 @@ body.inner-page {
 
         font-size: 30px;
     }
+
+
+    /* ABOUT ME */
 
     .about-layout,
     .research-item {
@@ -1134,7 +1177,6 @@ body.inner-page {
         max-width: 260px;
 
         margin-left: auto;
-
         margin-right: auto;
     }
 
@@ -1153,16 +1195,34 @@ body.inner-page {
     }
 
 
-    /* EDUCATION */
+    /* ACADEMIC SECTIONS */
 
+    .content-section {
+
+        margin-top: 30px;
+
+        padding-top: 15px;
+    }
+
+    .content-section h2 {
+
+        font-size: 23px;
+
+        margin-bottom: 15px;
+    }
+
+    .interest-item,
     .education-item {
 
         grid-template-columns: 1fr;
 
         gap: 8px;
 
-        padding: 20px 0;
+        padding: 16px 0;
     }
+
+
+    /* EDUCATION */
 
     .education-date {
 
@@ -1178,12 +1238,12 @@ body.inner-page {
 
         flex-direction: column;
 
-        gap: 4px;
+        gap: 3px;
     }
 
     .education-header h3 {
 
-        font-size: 17px;
+        font-size: 16px;
     }
 
     .education-location {
@@ -1191,21 +1251,34 @@ body.inner-page {
         font-size: 12px;
     }
 
+    .education-details p {
+
+        font-size: 14px;
+    }
+
     .education-details p.education-degree {
 
         font-size: 15px;
     }
 
-    .education-details p {
 
-        font-size: 14px;
+    /* RESEARCH INTERESTS */
+
+    .interest-item h3 {
+
+        font-size: 16px;
+    }
+
+    .interest-item p {
+
+        font-size: 15px;
     }
 
 }
 
 
 /* =========================================
-   22. ACCESSIBILITY
+   23. ACCESSIBILITY
 ========================================= */
 
 a:focus-visible {
