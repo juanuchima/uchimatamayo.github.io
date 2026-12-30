@@ -147,7 +147,8 @@ body.home-page {
 .hero-content {
     max-width: 1200px;
     width: 100%;
-    animation: appear 1.2s ease;
+    opacity: 1;
+    animation: none;
 }
 
 @keyframes appear {
