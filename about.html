@@ -9,35 +9,45 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>About me | Juan Pablo Uchima Tamayo</title>
+    <title>About me | Juan Pablo Uchima-Tamayo</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=10">
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 </head>
 
-<body class="inner-page">
+<body class="inner-page about-page">
+
+
+    <!-- NAVIGATION -->
 
     <header class="inner-header">
 
         <nav class="navbar">
 
             <a href="index.html" class="logo">
-                JP. UCHIMA
+                J.P. Uchima-Tamayo
             </a>
 
             <div class="nav-links">
 
                 <a href="index.html">Home</a>
+
                 <a href="about.html" class="active">About me</a>
+
                 <a href="research.html">Research</a>
+
                 <a href="publications.html">Publications</a>
+
                 <a href="projects.html">Projects</a>
+
                 <a href="teaching.html">Teaching</a>
+
                 <a href="outreach.html">Outreach</a>
-                <a href="contact.html">Contact</a>
+
+                <a href="mailto:juan.uchima@noirlab.edu">Contact</a>
 
             </div>
 
@@ -46,70 +56,112 @@
     </header>
 
 
+    <!-- MAIN CONTENT -->
+
     <main class="page-content">
+
 
         <h1 class="page-title">About me</h1>
 
+
         <div class="about-layout">
 
-            <div>
+
+            <!-- LEFT COLUMN: PERSONAL INFORMATION -->
+
+            <aside class="about-profile">
 
                 <img src="images/Personal.jpeg"
                      alt="Juan Pablo Uchima-Tamayo"
-                     class="profile-photo"
-                     onerror="this.style.display='none'; document.getElementById('placeholder').style.display='grid';">
-
-                <div id="placeholder"
-                     class="photo-placeholder"
-                     style="display:none;">
-
-                    <i class="fas fa-user"></i>
-
-                </div>
-
-            </div>
-
-            <div class="about-text">
+                     class="profile-photo">
 
                 <h2>Juan Pablo Uchima-Tamayo</h2>
 
-           
+                <p class="profile-location">
 
-                <p>
+                    <i class="fas fa-location-dot"></i>
 
-                    I am an astronomer and data scientist based in La Serena, Chile. My research interests focus on the conservation 
-                    and protection of the night sky, particularly on understanding how artificial light at night (ALAN) affects 
-                    astronomical observations and nocturnal environments.
+                    La Serena, Chile
 
                 </p>
 
+                <div class="profile-social">
+
+                    <a href="https://github.com/juanuchima"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="GitHub">
+
+                        <i class="fab fa-github"></i>
+
+                    </a>
+
+                    <a href="mailto:juan.uchima@noirlab.edu"
+                       aria-label="Email">
+
+                        <i class="fas fa-envelope"></i>
+
+                    </a>
+
+                </div>
+
+            </aside>
+
+
+            <!-- RIGHT COLUMN: BIOGRAPHY -->
+
+            <div class="about-text">
+
                 <p>
-
-                    I currently work as a Data Analyst at the <a href="https://opcc.cl/" target="_blank" rel="noopener noreferrer"> Office 
-                    for the Oficina de Protección de la Calidad del Cielo del Norte de Chile (OPCC) </a>, where my work focuses on monitoring, 
-                    characterizing, and modelling light pollution. My research combines data from ground-based instruments, satellite remote 
-                    sensing, and computational models to understand the spatial and temporal evolution of artificial light at night (ALAN) and 
-                    assess its impact on astronomical observatories and nocturnal environments.
-
+                    I am an astronomer and data scientist based in La Serena,
+                    Chile. My research interests focus on the conservation
+                    and protection of the night sky, particularly on
+                    understanding how artificial light at night (ALAN)
+                    affects astronomical observations and nocturnal
+                    environments.
                 </p>
 
                 <p>
-                   Beyond my research, education plays an important role in my professional career. I am a lecturer at the School of Engineering 
-                   at <a href="https://udalba.cl/" target="_blank" rel="noopener noreferrer">Universidad del Alba</a>, where I teach physics 
-                   courses to undergraduate engineering students.
+                    I currently work as a Data Analyst at the
+                    <a href="https://opcc.cl/"
+                       target="_blank"
+                       rel="noopener noreferrer">Oficina de Protección de la Calidad del Cielo del Norte de Chile (OPCC)</a>,
+                    where my work focuses on monitoring, characterizing,
+                    and modelling light pollution. My research combines
+                    data from ground-based instruments, satellite remote
+                    sensing, and computational models to understand the
+                    spatial and temporal evolution of artificial light
+                    at night (ALAN) and assess its impact on astronomical
+                    observatories and nocturnal environments.
                 </p>
 
                 <p>
-
-                   My commitment to education extends beyond the university classroom through my involvement in astronomy outreach, science communication, 
-                   and inclusive astronomy. I am particularly interested in developing accessible educational resources and hands-on learning experiences 
-                    that bring astronomy closer to diverse audiences, with a special focus on people with visual impairments.
-
+                    Beyond my research, education plays an important role
+                    in my professional career. I am a lecturer at the
+                    School of Engineering at
+                    <a href="https://udalba.cl/"
+                       target="_blank"
+                       rel="noopener noreferrer">Universidad del Alba</a>,
+                    where I teach physics courses to undergraduate
+                    engineering students.
                 </p>
 
                 <p>
-                    By combining research, education, and public engagement, I seek to contribute to the conservation and protection of the night sky while 
-                    promoting more accessible and inclusive astronomy.
+                    My commitment to education extends beyond the
+                    university classroom through my involvement in
+                    astronomy outreach, science communication, and
+                    inclusive astronomy. I am particularly interested
+                    in developing accessible educational resources and
+                    hands-on learning experiences that bring astronomy
+                    closer to diverse audiences, with a special focus
+                    on people with visual impairments.
+                </p>
+
+                <p>
+                    By combining research, education, and public engagement,
+                    I seek to contribute to the conservation and protection
+                    of the night sky while promoting more accessible and
+                    inclusive astronomy.
                 </p>
 
             </div>
@@ -117,43 +169,92 @@
         </div>
 
 
+        <!-- PROFESSIONAL EXPERIENCE -->
+
         <section class="content-section">
 
             <h2>Professional experience</h2>
 
-            <h3>Data Scientist</h3>
+            <article class="experience-item">
 
-            <p>AURA / OPCC</p>
+                <h3>Data Analyst</h3>
 
-            <h3>Research internship</h3>
+                <p>
 
-            <p>Gemini Observatory / NSF NOIRLab</p>
+                    AURA /
+                    <a href="https://opcc.cl/"
+                       target="_blank"
+                       rel="noopener noreferrer">OPCC</a>
 
-            <h3>University teaching</h3>
+                </p>
 
-            <p>Physics, Mathematics and Engineering</p>
+            </article>
+
+
+            <article class="experience-item">
+
+                <h3>University Lecturer</h3>
+
+                <p>
+
+                    School of Engineering —
+
+                    <a href="https://udalba.cl/"
+                       target="_blank"
+                       rel="noopener noreferrer">Universidad del Alba</a>
+
+                </p>
+
+            </article>
+
+
+            <article class="experience-item">
+
+                <h3>Research Internship</h3>
+
+                <p>Gemini Observatory / NSF NOIRLab</p>
+
+            </article>
 
         </section>
 
+
+        <!-- EDUCATION -->
 
         <section class="content-section">
 
             <h2>Education</h2>
 
-            <h3>Doctoral studies in Astronomy</h3>
+            <article class="experience-item">
 
-            <p>Universidad de La Serena, Chile</p>
+                <h3>Doctoral studies in Astronomy</h3>
+
+                <p>Universidad de La Serena, Chile</p>
+
+            </article>
 
         </section>
+
 
     </main>
 
 
+    <!-- FOOTER -->
+
     <footer class="inner-footer">
 
-        &copy; 2026 Juan Pablo Uchima Tamayo
+        &copy; <span id="year"></span>
+        Juan Pablo Uchima-Tamayo
 
     </footer>
+
+
+    <script>
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+    </script>
 
 </body>
 
