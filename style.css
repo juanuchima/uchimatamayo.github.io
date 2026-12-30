@@ -110,13 +110,11 @@ body.home-page {
 
 .logo {
     font-family: 'Montserrat', sans-serif;
-
     font-size: 20px;
     font-weight: 600;
     letter-spacing: 2px;
 
     white-space: nowrap;
-
     color: #ffffff;
 }
 
@@ -440,8 +438,6 @@ body.inner-page {
 
     gap: 45px;
 
-    /* Vertical alignment of photo and biography */
-
     align-items: center;
 }
 
@@ -486,9 +482,6 @@ body.inner-page {
 .about-page .about-profile .profile-location {
     display: none;
 }
-
-
-/* OPTIONAL PHOTO PLACEHOLDER */
 
 .photo-placeholder {
     width: 100%;
@@ -768,7 +761,7 @@ body.inner-page {
 
 
 /* =========================================
-   17. RESEARCH AND PROJECTS PAGES
+   17. RESEARCH AND PROJECTS
 ========================================= */
 
 .research-item {
@@ -830,7 +823,198 @@ body.inner-page {
 
 
 /* =========================================
-   18. PUBLICATIONS
+   18. PUBLICATIONS - MAIN LAYOUT
+========================================= */
+
+.publications-page .page-content {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 50px auto;
+}
+
+.publications-layout {
+    display: grid;
+
+    grid-template-columns: 210px minmax(0, 1fr);
+
+    align-items: start;
+
+    gap: 45px;
+}
+
+.publications-sidebar .page-title {
+    font-size: 30px;
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    margin-top: 0;
+
+    overflow-wrap: break-word;
+}
+
+.publications-content {
+    min-width: 0;
+}
+
+
+/* =========================================
+   19. PUBLICATIONS SUMMARY
+========================================= */
+
+.publications-page .publications-summary {
+    font-family: 'Inter', sans-serif;
+
+    font-size: 15px;
+    font-weight: 400;
+
+    color: var(--secondary);
+
+    margin: 0 0 25px;
+}
+
+.publications-summary a {
+    color: var(--link);
+
+    font-weight: 500;
+}
+
+.publications-summary a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   20. PUBLICATION GROUPS
+========================================= */
+
+.publication-group {
+    margin-bottom: 35px;
+}
+
+.publication-group:last-child {
+    margin-bottom: 0;
+}
+
+.publications-page .publication-group > h2 {
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 22px;
+    font-weight: 600;
+
+    color: var(--primary);
+
+    margin: 0 0 12px;
+}
+
+
+/* =========================================
+   21. INDIVIDUAL PUBLICATIONS
+========================================= */
+
+.publication-entry {
+    display: grid;
+
+    grid-template-columns: 65px minmax(0, 1fr);
+
+    gap: 20px;
+
+    align-items: start;
+
+    padding: 20px 0;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.publication-entry:last-child {
+    border-bottom: none;
+}
+
+.publication-date {
+    font-family: 'Inter', sans-serif;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    line-height: 1.7;
+
+    color: var(--secondary);
+}
+
+.publication-info {
+    min-width: 0;
+}
+
+
+/* =========================================
+   22. PUBLICATION TITLES
+========================================= */
+
+.publications-page .publication-title {
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    line-height: 1.6;
+
+    margin: 0 0 6px;
+}
+
+.publication-title a {
+    color: var(--primary);
+
+    transition: color 0.2s ease;
+}
+
+.publication-title a:hover {
+    color: var(--link);
+
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   23. PUBLICATION AUTHORS AND JOURNALS
+========================================= */
+
+.publications-page .publication-authors {
+    font-family: 'Inter', sans-serif;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    line-height: 1.7;
+
+    color: var(--text);
+
+    margin: 0 0 4px;
+}
+
+.publication-authors strong {
+    font-weight: 700;
+
+    color: var(--primary);
+}
+
+.publications-page .publication-journal {
+    font-family: 'Inter', sans-serif;
+
+    font-size: 14px;
+    font-weight: 400;
+    font-style: italic;
+
+    line-height: 1.7;
+
+    color: var(--secondary);
+
+    margin: 0;
+}
+
+
+/* =========================================
+   24. ADDITIONAL PUBLICATION SETTINGS
 ========================================= */
 
 .publication {
@@ -876,7 +1060,142 @@ body.inner-page {
 
 
 /* =========================================
-   19. INTERNAL PAGE BUTTONS
+   25. CONFERENCES & SCIENTIFIC MEETINGS
+========================================= */
+
+.conferences-layout {
+    margin-top: 50px;
+
+    padding-top: 35px;
+
+    border-top: 1px solid var(--border);
+}
+
+.conferences-layout .page-title {
+    font-size: 28px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================
+   26. CONFERENCE ENTRIES
+========================================= */
+
+.conference-entry {
+    display: grid;
+
+    grid-template-columns: 100px minmax(0, 1fr);
+
+    gap: 20px;
+
+    align-items: start;
+
+    padding: 20px 0;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.conference-entry:last-child {
+    border-bottom: none;
+}
+
+.conference-info {
+    min-width: 0;
+}
+
+
+/* =========================================
+   27. CONFERENCE DATES
+========================================= */
+
+.conference-date {
+    font-family: 'Inter', sans-serif;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    line-height: 1.7;
+
+    color: var(--secondary);
+}
+
+
+/* =========================================
+   28. CONFERENCE NAME AND LOCATION
+========================================= */
+
+.conference-header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: baseline;
+
+    flex-wrap: wrap;
+
+    gap: 5px 15px;
+
+    margin-bottom: 8px;
+}
+
+.publications-page .conference-header h3 {
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    line-height: 1.6;
+
+    color: var(--primary);
+
+    margin: 0;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.conference-location {
+    font-family: 'Inter', sans-serif;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    color: var(--secondary);
+
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   29. CONFERENCE PRESENTATION TITLE
+========================================= */
+
+.publications-page .conference-title {
+    font-family: 'Inter', sans-serif;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    line-height: 1.8;
+
+    color: var(--text);
+
+    margin: 0;
+}
+
+.publications-page .conference-role {
+    font-size: 14px;
+    font-weight: 500;
+    font-style: italic;
+
+    color: var(--secondary);
+
+    margin: 0 0 5px;
+}
+
+
+/* =========================================
+   30. INTERNAL PAGE BUTTONS
 ========================================= */
 
 .page-btn {
@@ -905,7 +1224,7 @@ body.inner-page {
 
 
 /* =========================================
-   20. INTERNAL FOOTER
+   31. INTERNAL FOOTER
 ========================================= */
 
 .inner-footer {
@@ -925,7 +1244,7 @@ body.inner-page {
 
 
 /* =========================================
-   21. TABLETS
+   32. TABLETS
 ========================================= */
 
 @media (max-width: 1000px) {
@@ -980,11 +1299,43 @@ body.inner-page {
         gap: 25px;
     }
 
+    .publications-layout {
+        grid-template-columns: 170px minmax(0, 1fr);
+
+        gap: 30px;
+    }
+
+    .publications-sidebar .page-title {
+        font-size: 25px;
+    }
+
+    .publication-entry {
+        grid-template-columns: 55px minmax(0, 1fr);
+
+        gap: 15px;
+    }
+
+    .conference-entry {
+        grid-template-columns: 90px minmax(0, 1fr);
+
+        gap: 15px;
+    }
+
+    .conferences-layout .page-title {
+        font-size: 23px;
+    }
+
+    .conference-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
 }
 
 
 /* =========================================
-   22. MOBILE DEVICES
+   33. MOBILE DEVICES
 ========================================= */
 
 @media (max-width: 650px) {
@@ -1062,6 +1413,9 @@ body.inner-page {
         margin-bottom: 25px;
     }
 
+
+    /* ABOUT ME */
+
     .about-layout {
         grid-template-columns: 1fr;
 
@@ -1103,6 +1457,9 @@ body.inner-page {
         margin-bottom: 15px;
     }
 
+
+    /* RESEARCH INTERESTS AND EDUCATION */
+
     .about-page .interest-item,
     .about-page .education-item {
         grid-template-columns: 1fr;
@@ -1127,6 +1484,9 @@ body.inner-page {
         margin-bottom: 5px;
     }
 
+
+    /* RESEARCH AND PROJECTS */
+
     .research-item {
         grid-template-columns: 1fr;
 
@@ -1137,11 +1497,94 @@ body.inner-page {
         max-width: 100%;
     }
 
+
+    /* PUBLICATIONS */
+
+    .publications-page .page-content {
+        margin: 30px auto;
+    }
+
+    .publications-layout {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+    .publications-sidebar .page-title {
+        font-size: 28px;
+
+        margin-bottom: 5px;
+    }
+
+    .publications-page .publication-group > h2 {
+        font-size: 20px;
+    }
+
+    .publication-entry {
+        grid-template-columns: 45px minmax(0, 1fr);
+
+        gap: 12px;
+
+        padding: 18px 0;
+    }
+
+    .publications-page .publication-title {
+        font-size: 15px;
+    }
+
+    .publications-page .publication-authors,
+    .publications-page .publication-journal {
+        font-size: 13px;
+    }
+
+    .publication-date {
+        font-size: 12px;
+    }
+
+
+    /* CONFERENCES */
+
+    .conferences-layout {
+        margin-top: 30px;
+
+        padding-top: 25px;
+    }
+
+    .conferences-layout .page-title {
+        font-size: 26px;
+    }
+
+    .conference-entry {
+        grid-template-columns: 75px minmax(0, 1fr);
+
+        gap: 12px;
+
+        padding: 15px 0;
+    }
+
+    .conference-date {
+        font-size: 11px;
+    }
+
+    .publications-page .conference-header h3 {
+        font-size: 15px;
+    }
+
+    .conference-location {
+        font-size: 12px;
+
+        white-space: normal;
+    }
+
+    .publications-page .conference-title {
+        font-size: 13px;
+    }
+
 }
 
 
 /* =========================================
-   23. ACCESSIBILITY
+   34. ACCESSIBILITY
 ========================================= */
 
 a:focus-visible {
