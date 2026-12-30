@@ -6,514 +6,111 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description"
-          content="Juan Pablo Uchima Tamayo - Astronomer, Data Scientist and Educator">
+    <title>Juan Pablo Uchima Tamayo</title>
 
-    <title>Juan Pablo Uchima Tamayo | Astronomer</title>
-
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=5">
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
-<body>
+<body class="home-page">
 
-    <!-- NAVIGATION -->
+    <!-- MENU -->
 
-    <header>
+    <header class="home-header">
+
         <nav class="navbar">
-            <a class="logo" href="#home">JP. UCHIMA</a>
+
+            <a href="index.html" class="logo">
+                JP. UCHIMA
+            </a>
 
             <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#research">Research</a>
-                <a href="#publications">Publications</a>
-                <a href="#projects">Projects</a>
-                <a href="#teaching">Teaching</a>
-                <a href="#outreach">Outreach</a>
-                <a href="#contact">Contact</a>
 
-                <button id="theme-toggle"
-                        aria-label="Toggle dark mode">
-                    <i class="fas fa-moon"></i>
-                </button>
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About me</a>
+                <a href="research.html">Research</a>
+                <a href="mailto:juan.uchima@noirlab.edu">Contact</a>
+
             </div>
+
         </nav>
+
     </header>
 
+    <!-- MAIN CONTENT -->
 
-    <!-- HOME -->
-
-    <section id="home" class="hero">
+    <main class="hero">
 
         <div class="hero-content">
 
-            <img src="images/profile.jpg"
-                 alt="Juan Pablo Uchima Tamayo"
-                 class="profile-photo">
-
             <h1>Juan Pablo Uchima Tamayo</h1>
 
-            <h2>Astronomer | Data Scientist | Educator</h2>
+            <div class="hero-line"></div>
 
-            <p>
+            <h2>
+                Astronomer · Data Scientist · Educator
+            </h2>
+
+            <p class="hero-description">
                 Exploring the night sky through science,
                 technology and education.
             </p>
 
-            <p class="location">
-                <i class="fas fa-location-dot"></i>
-                La Serena, Chile
-            </p>
-
             <div class="hero-buttons">
 
-                <a href="#research" class="btn">
-                    Explore my research
+                <a href="about.html" class="hero-btn">
+                    ABOUT ME
                 </a>
 
-                <a href="files/CV.pdf"
-                   class="btn btn-outline"
-                   target="_blank">
-                    <i class="fas fa-download"></i>
-                    Curriculum Vitae
-                </a>
-
-            </div>
-
-            <div class="social-links">
-
-                <a href="https://github.com/uchimatamayo"
-                   target="_blank"
-                   aria-label="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-
-                <a href="https://scholar.google.com/"
-                   target="_blank"
-                   aria-label="Google Scholar">
-                    <i class="fas fa-graduation-cap"></i>
-                </a>
-
-                <a href="https://orcid.org/"
-                   target="_blank"
-                   aria-label="ORCID">
-                    <i class="fab fa-orcid"></i>
-                </a>
-
-                <a href="https://www.linkedin.com/"
-                   target="_blank"
-                   aria-label="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-
-                <a href="mailto:juan.uchima@noirlab.edu"
-                   aria-label="Email">
-                    <i class="fas fa-envelope"></i>
+                <a href="research.html" class="hero-btn">
+                    MY RESEARCH
                 </a>
 
             </div>
 
         </div>
 
-    </section>
+    </main>
 
+    <!-- FOOTER -->
 
-    <!-- ABOUT ME -->
+    <footer class="home-footer">
 
-    <section id="about" class="section">
+        <div class="social-links">
 
-        <span class="section-label">01 / ABOUT</span>
+            <a href="https://github.com/juanuchima"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
 
-        <h2>About me</h2>
-
-        <p>
-            I am an astronomer and data scientist based in
-            La Serena, Chile. My research focuses on night
-            sky brightness, artificial light at night (ALAN),
-            light pollution and the protection of astronomical
-            observing sites.
-        </p>
-
-        <p>
-            My work combines ground-based observations,
-            satellite remote sensing, computational modelling
-            and data science to understand the spatial and
-            temporal evolution of artificial light at night.
-        </p>
-
-        <p>
-            I am also interested in astronomy education,
-            accessibility and the development of inclusive
-            educational resources for people with visual
-            disabilities.
-        </p>
-
-        <div class="card-grid">
-
-            <article class="card">
-                <i class="fas fa-graduation-cap"></i>
-                <h3>Education</h3>
-                <p>PhD in Astronomy</p>
-                <p>Universidad de La Serena, Chile</p>
-            </article>
-
-            <article class="card">
-                <i class="fas fa-briefcase"></i>
-                <h3>Current position</h3>
-                <p>Data Scientist</p>
-                <p>AURA / OPCC</p>
-            </article>
-
-            <article class="card">
-                <i class="fas fa-globe-americas"></i>
-                <h3>Research location</h3>
-                <p>La Serena, Chile</p>
-                <p>Dark-sky protection in northern Chile</p>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- RESEARCH -->
-
-    <section id="research" class="section alternate">
-
-        <span class="section-label">02 / RESEARCH</span>
-
-        <h2>Research interests</h2>
-
-        <div class="card-grid">
-
-            <article class="card">
-                <i class="fas fa-star"></i>
-                <h3>Night Sky Brightness</h3>
-                <p>
-                    Monitoring and characterization of
-                    natural and artificial night sky brightness
-                    using ground-based instruments.
-                </p>
-            </article>
-
-            <article class="card">
-                <i class="fas fa-lightbulb"></i>
-                <h3>Artificial Light at Night</h3>
-                <p>
-                    Spatial and temporal analysis of light
-                    pollution and its effects on astronomical
-                    observations and nocturnal environments.
-                </p>
-            </article>
-
-            <article class="card">
-                <i class="fas fa-satellite"></i>
-                <h3>Satellite Remote Sensing</h3>
-                <p>
-                    Analysis of nighttime satellite observations,
-                    including VIIRS, DMSP-OLS and SDGSAT-1.
-                </p>
-            </article>
-
-            <article class="card">
-                <i class="fas fa-code"></i>
-                <h3>Computational Modelling</h3>
-                <p>
-                    Modelling artificial sky brightness,
-                    radiative transfer and light pollution
-                    scenarios.
-                </p>
-            </article>
-
-            <article class="card">
-                <i class="fas fa-chart-line"></i>
-                <h3>Data Science</h3>
-                <p>
-                    Scientific programming, geospatial analysis,
-                    data visualization and statistical modelling.
-                </p>
-            </article>
-
-            <article class="card">
-                <i class="fas fa-universal-access"></i>
-                <h3>Inclusive Astronomy</h3>
-                <p>
-                    Accessible astronomy education through
-                    tactile models and inclusive learning
-                    experiences.
-                </p>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- PUBLICATIONS -->
-
-    <section id="publications" class="section">
-
-        <span class="section-label">03 / PUBLICATIONS</span>
-
-        <h2>Scientific publications</h2>
-
-        <p>
-            Peer-reviewed publications and scientific
-            contributions related to light pollution,
-            night sky brightness and astronomy.
-        </p>
-
-        <!-- Add your verified publications here -->
-
-        <div class="publication">
-
-            <span class="year">2024</span>
-
-            <h3>Publication title</h3>
-
-            <p>Authors</p>
-
-            <p><em>The Astronomical Journal</em></p>
-
-            <!-- Replace # with your DOI -->
-
-            <a href="#" class="text-link">
-                <i class="fas fa-external-link-alt"></i>
-                Read article
+            <a href="mailto:juan.uchima@noirlab.edu"
+               aria-label="Email">
+                <i class="fas fa-envelope"></i>
             </a>
 
         </div>
 
-        <a href="https://scholar.google.com/"
-           target="_blank"
-           class="btn">
-            Google Scholar
-        </a>
-
-    </section>
-
-
-    <!-- PROJECTS -->
-
-    <section id="projects" class="section alternate">
-
-        <span class="section-label">04 / PROJECTS</span>
-
-        <h2>Research projects</h2>
-
-        <div class="card-grid">
-
-            <article class="card">
-                <i class="fas fa-laptop-code"></i>
-                <h3>ILLUMINA Online</h3>
-                <p>
-                    A web-based platform designed to make
-                    light pollution modelling more accessible
-                    and support dark-sky protection.
-                </p>
-                <span class="tag">Light pollution modelling</span>
-            </article>
-
-            <article class="card">
-                <i class="fas fa-camera"></i>
-                <h3>Night Sky Monitoring</h3>
-                <p>
-                    Monitoring and characterization of night
-                    sky brightness at astronomical sites
-                    in northern Chile.
-                </p>
-                <span class="tag">Dark-sky protection</span>
-            </article>
-
-            <article class="card">
-                <i class="fas fa-earth-americas"></i>
-                <h3>Satellite Nighttime Lights</h3>
-                <p>
-                    Analysis of historical and contemporary
-                    satellite observations to investigate
-                    artificial light emissions.
-                </p>
-                <span class="tag">Remote sensing</span>
-            </article>
-
-            <article class="card">
-                <i class="fas fa-hand"></i>
-                <h3>AstronomíaConTacto</h3>
-                <p>
-                    Development of tactile astronomical
-                    models and accessible educational
-                    experiences.
-                </p>
-                <span class="tag">Inclusive education</span>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- TEACHING -->
-
-    <section id="teaching" class="section">
-
-        <span class="section-label">05 / TEACHING</span>
-
-        <h2>Teaching experience</h2>
-
         <p>
-            My teaching experience includes university-level
-            courses in physics, mathematics and engineering.
+            <i class="fas fa-location-dot"></i>
+            La Serena, Chile
         </p>
 
-        <div class="card-grid">
-
-            <article class="card">
-                <h3>Physics</h3>
-                <p>Physics I</p>
-                <p>Physics II</p>
-                <p>Electromagnetism</p>
-            </article>
-
-            <article class="card">
-                <h3>Mathematics</h3>
-                <p>Calculus II</p>
-                <p>Algebra II</p>
-            </article>
-
-            <article class="card">
-                <h3>Engineering</h3>
-                <p>Electrical Engineering and Motors</p>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- OUTREACH -->
-
-    <section id="outreach" class="section alternate">
-
-        <span class="section-label">06 / OUTREACH</span>
-
-        <h2>Education and outreach</h2>
-
-        <p>
-            I believe astronomy should be accessible to everyone.
-            My outreach activities focus on inclusive astronomy,
-            science communication and environmental awareness.
-        </p>
-
-        <div class="card-grid">
-
-            <article class="card">
-                <h3>Inclusive Astronomy</h3>
-                <p>
-                    Tactile models and accessible educational
-                    activities for people with visual disabilities.
-                </p>
-            </article>
-
-            <article class="card">
-                <h3>Dark-Sky Education</h3>
-                <p>
-                    Educational activities focused on light
-                    pollution and the importance of protecting
-                    natural darkness.
-                </p>
-            </article>
-
-            <article class="card">
-                <h3>Science Communication</h3>
-                <p>
-                    Bringing astronomy closer to schools,
-                    communities and the general public.
-                </p>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT -->
-
-    <section id="contact" class="section contact">
-
-        <span class="section-label">07 / CONTACT</span>
-
-        <h2>Let's connect</h2>
-
-        <p>
-            I am interested in scientific collaborations,
-            research projects and educational initiatives.
-        </p>
-
-        <a href="mailto:juan.uchima@noirlab.edu"
-           class="btn">
-            <i class="fas fa-envelope"></i>
-            Contact me
-        </a>
-
-        <p>La Serena, Coquimbo Region, Chile</p>
-
-    </section>
-
-
-    <!-- FOOTER -->
-
-    <footer>
-
-        <p>
+        <p class="copyright">
             &copy; <span id="year"></span>
             Juan Pablo Uchima Tamayo
         </p>
 
-        <p>Designed for GitHub Pages</p>
-
     </footer>
 
-
-    <!-- JAVASCRIPT -->
-
     <script>
-
         document.getElementById("year").textContent =
             new Date().getFullYear();
-
-        const toggle = document.getElementById("theme-toggle");
-
-        if (localStorage.getItem("theme") === "dark") {
-            document.body.classList.add("dark");
-        }
-
-        function updateIcon() {
-            toggle.innerHTML = document.body.classList.contains("dark")
-                ? '<i class="fas fa-sun"></i>'
-                : '<i class="fas fa-moon"></i>';
-        }
-
-        updateIcon();
-
-        toggle.addEventListener("click", function () {
-
-            document.body.classList.toggle("dark");
-
-            localStorage.setItem(
-                "theme",
-                document.body.classList.contains("dark")
-                    ? "dark"
-                    : "light"
-            );
-
-            updateIcon();
-
-        });
-
     </script>
 
 </body>
+
 </html>
