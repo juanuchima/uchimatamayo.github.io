@@ -52,7 +52,6 @@ img {
 ========================================= */
 
 body.home-page {
-
     min-height: 100vh;
     min-height: 100svh;
 
@@ -117,6 +116,7 @@ body.home-page {
     letter-spacing: 2px;
 
     white-space: nowrap;
+
     color: #ffffff;
 }
 
@@ -124,6 +124,7 @@ body.home-page {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
+
     gap: 25px;
 }
 
@@ -227,6 +228,7 @@ body.home-page {
 .hero h2 {
     font-size: clamp(16px, 2vw, 23px);
     font-weight: 400;
+
     color: #ffffff;
 }
 
@@ -242,11 +244,13 @@ body.home-page {
 .welcome {
     font-size: 12px;
     letter-spacing: 5px;
+
     margin-bottom: 20px;
 }
 
 .hero-description {
     font-size: 15px;
+
     color: #f1f5f9;
 }
 
@@ -270,7 +274,6 @@ body.home-page {
 
 .hero-btn {
     display: flex;
-
     align-items: center;
     justify-content: center;
 
@@ -283,6 +286,7 @@ body.home-page {
     font-family: 'Montserrat', sans-serif;
     font-size: 12px;
     font-weight: 600;
+
     letter-spacing: 2px;
     text-transform: uppercase;
 
@@ -323,6 +327,7 @@ body.home-page {
     justify-content: center;
 
     gap: 25px;
+
     margin-bottom: 12px;
 }
 
@@ -343,12 +348,15 @@ body.home-page {
 .home-footer p,
 .home-footer .location {
     font-size: 13px;
+
     letter-spacing: 1px;
 }
 
 .copyright {
     font-size: 11px !important;
+
     margin-top: 10px;
+
     opacity: 0.8;
 }
 
@@ -430,15 +438,21 @@ body.inner-page {
 
     grid-template-columns: 260px minmax(0, 1fr);
 
-    align-items: start;
-
     gap: 45px;
+
+    /* Vertical alignment of photo and biography */
+
+    align-items: center;
 }
 
 .about-profile {
     width: 100%;
 
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    align-self: center;
 }
 
 
@@ -459,34 +473,17 @@ body.inner-page {
 
     border-radius: 4px;
 
-    margin: 0 auto 12px;
+    margin: 0 auto;
 }
 
 
-/* SMALL NAME BELOW THE PHOTO */
+/* REMOVE NAME AND SOCIAL INFORMATION */
 
 .about-page .about-profile h2,
 .about-page .about-profile h3,
-.about-page .about-profile .profile-name {
-    font-family: 'Montserrat', sans-serif;
-
-    font-size: 12px;
-    font-weight: 500;
-    line-height: 1.5;
-
-    color: var(--primary);
-
-    text-align: center;
-    letter-spacing: 0;
-
-    margin: 0;
-}
-
-
-/* REMOVE PROFILE SOCIAL LINKS AND LOCATION */
-
-.about-profile .profile-social,
-.about-profile .profile-location {
+.about-page .about-profile .profile-name,
+.about-page .about-profile .profile-social,
+.about-page .about-profile .profile-location {
     display: none;
 }
 
@@ -495,6 +492,7 @@ body.inner-page {
 
 .photo-placeholder {
     width: 100%;
+
     aspect-ratio: 3 / 4;
 
     display: grid;
@@ -540,6 +538,7 @@ body.inner-page {
 
 .about-text a {
     color: var(--link);
+
     font-weight: 500;
 }
 
@@ -809,6 +808,7 @@ body.inner-page {
 
 .research-item p {
     font-size: 15px;
+
     line-height: 1.8;
 
     color: var(--text);
@@ -953,6 +953,7 @@ body.inner-page {
 
     .hero-buttons {
         max-width: 650px;
+
         gap: 15px;
     }
 
@@ -960,6 +961,8 @@ body.inner-page {
         grid-template-columns: 210px minmax(0, 1fr);
 
         gap: 30px;
+
+        align-items: center;
     }
 
     .about-text {
@@ -988,6 +991,7 @@ body.inner-page {
 
     body.home-page {
         background-attachment: scroll;
+
         background-position: center center;
     }
 
@@ -1062,19 +1066,26 @@ body.inner-page {
         grid-template-columns: 1fr;
 
         gap: 25px;
+
+        align-items: center;
+    }
+
+    .about-profile {
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
     }
 
     .about-profile .profile-photo {
-        max-width: 200px;
-    }
+        max-width: 220px;
 
-    .about-page .about-profile h3,
-    .about-page .about-profile .profile-name {
-        font-size: 12px;
+        margin: 0 auto;
     }
 
     .about-text {
         font-size: 15px;
+
         line-height: 1.8;
 
         text-align: left;
@@ -1135,6 +1146,7 @@ body.inner-page {
 
 a:focus-visible {
     outline: 2px solid #38bdf8;
+
     outline-offset: 5px;
 }
 
